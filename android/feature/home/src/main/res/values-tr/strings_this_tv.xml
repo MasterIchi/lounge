@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="this_tv_storage_title">Depolama</string>
+    <string name="this_tv_storage_free">%1$s boş</string>
+    <string name="this_tv_storage_subtitle">Uygulamaların daha hızlı açılmak için tuttuğu dosyaları siler. OK bunları boşaltır.</string>
+    <string name="this_tv_storage_needs_power">Yer açmak için Power Setup gerekir. OK açar.</string>
+    <string name="this_tv_storage_freeing">Boşaltılıyor…</string>
+    <string name="this_tv_storage_freed">%1$s boşaltıldı</string>
+    <string name="this_tv_storage_nothing">Boşaltılacak bir şey yoktu.</string>
+    <string name="this_tv_size_gb">%1$s GB</string>
+    <string name="this_tv_size_mb">%1$s MB</string>
+    <string name="this_tv_speed_title">Hız testi</string>
+    <string name="this_tv_speed_subtitle">Akışların ne kadar hızlı geldiğini görmek için Cloudflare\'den bir test dosyası indirir</string>
+    <string name="this_tv_speed_signal">Sinyal %%%1$d</string>
+    <string name="this_tv_speed_testing">Test ediliyor…</string>
+    <string name="this_tv_speed_mbps">%1$s Mbps</string>
+    <string name="this_tv_speed_4k">4K için yeterli</string>
+    <string name="this_tv_speed_hd">HD için yeterli ama 4K takılabilir</string>
+    <string name="this_tv_speed_sd">SD için yeterli ama HD takılabilir</string>
+    <string name="this_tv_speed_slow">Yavaş: çoğu akış takılacak</string>
+    <string name="this_tv_speed_failed">Test bitmedi. Bağlantıyı kontrol edip yeniden deneyin.</string>
+    <string name="this_tv_usage_title">Ekran süresi</string>
+    <string name="this_tv_usage_subtitle">TV\'nin son 7 günde ne kadar kullanıldığı. OK bu süreyi alan uygulamaları gösterir.</string>
+    <string name="this_tv_usage_needs_access">Kullanım erişimi gerekir. OK Power Setup\'ı açar.</string>
+    <string name="this_tv_usage_hours">%1$d sa %2$d dk</string>
+    <string name="this_tv_usage_minutes">%1$d dk</string>
+    <string name="this_tv_usage_none">Henüz yok</string>
+</resources>

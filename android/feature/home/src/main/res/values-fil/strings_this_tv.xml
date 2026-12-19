@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="this_tv_storage_title">Storage</string>
+    <string name="this_tv_storage_free">%1$s ang bakante</string>
+    <string name="this_tv_storage_subtitle">Binubura ang mga file na itinatabi ng mga app para mas mabilis magbukas. Pinapalaya ito ng OK.</string>
+    <string name="this_tv_storage_needs_power">Kailangan ng Power Setup para magpaluwag ng espasyo. Binubuksan ito ng OK.</string>
+    <string name="this_tv_storage_freeing">Pinapaluwag…</string>
+    <string name="this_tv_storage_freed">Nabakante ang %1$s</string>
+    <string name="this_tv_storage_nothing">Walang kailangang bakantehin.</string>
+    <string name="this_tv_size_gb">%1$s GB</string>
+    <string name="this_tv_size_mb">%1$s MB</string>
+    <string name="this_tv_speed_title">Speed test</string>
+    <string name="this_tv_speed_subtitle">Nagda-download ng test file mula sa Cloudflare para makita kung gaano kabilis dumating ang mga stream</string>
+    <string name="this_tv_speed_signal">Signal %1$d%%</string>
+    <string name="this_tv_speed_testing">Tine-test…</string>
+    <string name="this_tv_speed_mbps">%1$s Mbps</string>
+    <string name="this_tv_speed_4k">Sapat para sa 4K</string>
+    <string name="this_tv_speed_hd">Sapat para sa HD, pero baka mag-buffer ang 4K</string>
+    <string name="this_tv_speed_sd">Sapat para sa SD, pero baka mag-buffer ang HD</string>
+    <string name="this_tv_speed_slow">Mabagal: magbu-buffer ang karamihan ng stream</string>
+    <string name="this_tv_speed_failed">Hindi natapos ang test. Tingnan ang koneksyon, tapos subukan ulit.</string>
+    <string name="this_tv_usage_title">Screen time</string>
+    <string name="this_tv_usage_subtitle">Gaano katagal ginamit ang TV sa nakaraang 7 araw. Ipinapakita ng OK ang mga app na gumamit nito.</string>
+    <string name="this_tv_usage_needs_access">Kailangan ng usage access. Binubuksan ng OK ang Power Setup.</string>
+    <string name="this_tv_usage_hours">%1$d h %2$d min</string>
+    <string name="this_tv_usage_minutes">%1$d min</string>
+    <string name="this_tv_usage_none">Wala pa</string>
+</resources>

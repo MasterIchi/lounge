@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="this_tv_storage_title">Opslag</string>
+    <string name="this_tv_storage_free">%1$s vrij</string>
+    <string name="this_tv_storage_subtitle">Wist de bestanden die apps bewaren om sneller te starten. OK maakt ze vrij.</string>
+    <string name="this_tv_storage_needs_power">Ruimte vrijmaken heeft Power Setup nodig. OK opent het.</string>
+    <string name="this_tv_storage_freeing">Vrijmaken…</string>
+    <string name="this_tv_storage_freed">%1$s vrijgemaakt</string>
+    <string name="this_tv_storage_nothing">Er was niets vrij te maken.</string>
+    <string name="this_tv_size_gb">%1$s GB</string>
+    <string name="this_tv_size_mb">%1$s MB</string>
+    <string name="this_tv_speed_title">Snelheidstest</string>
+    <string name="this_tv_speed_subtitle">Downloadt een testbestand van Cloudflare om te zien hoe snel streams binnenkomen</string>
+    <string name="this_tv_speed_signal">Signaal %1$d%%</string>
+    <string name="this_tv_speed_testing">Testen…</string>
+    <string name="this_tv_speed_mbps">%1$s Mbit/s</string>
+    <string name="this_tv_speed_4k">Genoeg voor 4K</string>
+    <string name="this_tv_speed_hd">Genoeg voor HD, maar 4K kan haperen</string>
+    <string name="this_tv_speed_sd">Genoeg voor SD, maar HD kan haperen</string>
+    <string name="this_tv_speed_slow">Traag: de meeste streams zullen haperen</string>
+    <string name="this_tv_speed_failed">De test is niet afgerond. Controleer de verbinding en probeer het opnieuw.</string>
+    <string name="this_tv_usage_title">Schermtijd</string>
+    <string name="this_tv_usage_subtitle">Hoelang de tv de afgelopen 7 dagen aan stond. OK toont de apps die de tijd namen.</string>
+    <string name="this_tv_usage_needs_access">Heeft gebruikstoegang nodig. OK opent Power Setup.</string>
+    <string name="this_tv_usage_hours">%1$d u %2$d min</string>
+    <string name="this_tv_usage_minutes">%1$d min</string>
+    <string name="this_tv_usage_none">Nog niets</string>
+</resources>

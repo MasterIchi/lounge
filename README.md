@@ -48,7 +48,9 @@ server knows and what you tell it, and keeps all of that on the TV.
 
 **The Stage.** The top of the screen shows one thing at a time, with a strip of the next few
 under it. No app gets more than half of those places while another has something to continue.
-Move down into the rows and the Stage shrinks to a band with the title still on it.
+Move down into the rows and the Stage shrinks to a band with the title still on it. Where the
+strip has room, it follows the day: the newest headline from News feeds in the morning, and
+tonight's pick from your watchlist in the evening.
 
 <p align="center">
   <img src="docs/screenshots/home.png" width="49%" alt="The home screen with the Stage up: a still from Static Bloom large on the right, its magenta light on the wall and the Continue button, the title, year and director on the left, and a strip of what to watch next along the bottom">
@@ -59,7 +61,9 @@ Move down into the rows and the Stage shrinks to a band with the title still on 
 and plugins. Your apps holds the apps you pin, in your order, then the five you opened last (or
 ten, fifteen or none). Games get a row of their own, marked when a controller is connected.
 Plugins add rows too: one for each Plex, Jellyfin or Emby library, each Moonlight PC, or each
-Home Assistant room you give one. Empty rows stay off the screen.
+Home Assistant room you give one. Your watchlist gathers what Trakt and Simkl keep for later into
+one row, each title once, led by tonight's pick, a different one each day. Empty rows stay off
+the screen.
 
 Settings, Rows lists every row the home could show: OK shows or hides one, and holding OK picks
 it up to move. It also lists each app and plugin that Continue watching draws on, with how many
@@ -179,8 +183,11 @@ changed in plain words and puts it right through Power Setup, or says what to do
 opens the screen for it. Don't show this again accepts the TV as it now is. Nothing you never set
 up, or undid yourself, is mentioned, and no backup carries these notes to another TV.
 
-**The TV's own settings.** Settings has rows for the TV's network screen, showing Wi-Fi or
-Ethernet, its sound screen, showing where the sound comes out, its pairing screen for remotes,
+**The TV's own settings.** Settings, This TV can test the connection's speed (a download from
+Cloudflare, only when you press it) and say whether it is enough for HD or 4K, show the Wi-Fi
+signal and how much room is left, free the space apps keep only to start faster through Power
+Setup, and show how long the TV was used this week and in which apps. Settings has rows for the
+TV's network screen, showing Wi-Fi or Ethernet, its sound screen, showing where the sound comes out, its pairing screen for remotes,
 controllers and headphones, and the rest of its settings. While sound goes to Bluetooth
 headphones or a speaker, the top bar names them. With Nearby devices allowed, the pairing row
 shows the battery of each device that reports one, and Lounge says when one runs low. Some TVs

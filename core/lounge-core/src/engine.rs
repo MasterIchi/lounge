@@ -25,14 +25,14 @@ pub(crate) struct BuildIndex<'a> {
 }
 
 impl<'a> BuildIndex<'a> {
-    fn new(state: &'a State, now: i64, plugin_icon: &'a dyn Fn(&str) -> Option<String>) -> BuildIndex<'a> {
+    fn new(state: &'a State, now: i64, hour_local: u32, plugin_icon: &'a dyn Fn(&str) -> Option<String>) -> BuildIndex<'a> {
         BuildIndex {
             plugin_icon,
             airing: state.graph.airing_index(now),
             previews: state.graph.preview_channels(),
             plugin_names: state.plugins.iter().map(|p| (p.id.as_str(), p.manifest.name.as_str())).collect(),
             habits: &state.habits,
-            stage: state.graph.stage_candidates(STAGE_CAP),
+            stage: stage_items(state, now, hour_local),
             stage_shown: !state.graph.layout.stage_off,
             offline: offline_plugins(state),
             clock_24h: state.clock_24h,
@@ -78,10 +78,11 @@ pub(crate) fn plugin_notice(plugin: &str) -> String {
 
 /// The core rows and their titles, in default order. Every app is reachable from the All apps
 /// screen, which Your apps ends with, so there is no row of them all.
-pub(crate) const CORE_ROWS: [(&str, &str); 5] = [
+pub(crate) const CORE_ROWS: [(&str, &str); 6] = [
     ("continue", mark!("Continue watching")),
     ("apps", mark!("Your apps")),
     ("games", mark!("Games")),
+    ("watchlist", mark!("Your watchlist")),
     ("live", mark!("Live now")),
     ("tvcontrols", mark!("TV controls")),
 ];
@@ -234,6 +235,16 @@ pub(crate) fn row_infos(state: &State, config: &CoreConfig) -> Vec<RowInfo> {
                         };
                         (n, detail)
                     }
+                    "watchlist" => {
+                        let n = watchlist(state).len();
+                        let detail = if n == 0 {
+                            t!("Nothing yet")
+                        } else {
+                            // Translators: a title is a film, a show or the like.
+                            tn!(n, "{n} title", "{n} titles")
+                        };
+                        (n, detail)
+                    }
                     "apps" => {
                         let (pinned, recent) = graph.your_apps_counts();
                         let detail = match (pinned, recent) {
@@ -373,7 +384,7 @@ pub(crate) fn build_with(state: &State, config: &CoreConfig, utc_offset_minutes:
     let graph = &state.graph;
     let now = now_ms();
     let hour_local = local_hour(now, utc_offset_minutes);
-    let index = BuildIndex::new(state, now, plugin_icon);
+    let index = BuildIndex::new(state, now, hour_local, plugin_icon);
     let every_app = graph.every_app();
     let mut rows = Vec::new();
     let mut hidden_rows = Vec::new();
@@ -476,6 +487,33 @@ fn build_row(state: &State, index: &BuildIndex, row_id: &str, now: i64, config: 
             // The Stage strip already shows the first of them, so the row starts after it.
             let rest = items.into_iter().filter(|it| !index.on_stage(&it.id)).take(ROW_TILES).collect();
             (t!("Continue watching"), TileKind::Landscape, RowSize::M, None, rest)
+        }
+        "watchlist" => {
+            let mut items = watchlist(state);
+            if items.is_empty() {
+                return None;
+            }
+            // Tonight's pick leads the row, saying so.
+            let pick = tonights_pick(&items, now).map(|it| it.id.clone());
+            if let Some(at) = pick.as_ref().and_then(|id| items.iter().position(|it| &it.id == id)) {
+                let it = items.remove(at);
+                items.insert(0, it);
+            }
+            let portrait = items.iter().filter(|it| it.art_aspect > 0.0 && it.art_aspect < 0.9).count() * 2 > items.len();
+            let kind = if portrait { TileKind::Poster } else { TileKind::Landscape };
+            let tiles = items
+                .iter()
+                .take(ROW_TILES)
+                .map(|it| {
+                    let mut tile = provided(tile_for(graph, it, kind), graph, index, it);
+                    if pick.as_deref() == Some(it.id.as_str()) {
+                        // Translators: under one title in the watchlist row, chosen for this evening and changed each day.
+                        tile.subtitle = Some(t!("Tonight's pick"));
+                    }
+                    tile
+                })
+                .collect();
+            return Some(Row { id: row_id.to_string(), title: t!("Your watchlist"), kind, size: RowSize::M, badge: None, tiles, note: None });
         }
         "apps" => {
             // The row ends with the way to every app, and stands even with no pins and no recent
@@ -1121,13 +1159,100 @@ fn episode_line(it: &Item) -> Option<String> {
     })
 }
 
+/// The rows plugins keep a list of things to watch later in: Trakt's watchlist, Simkl's plans.
+pub(crate) const WATCHLIST_ROWS: [&str; 2] = ["watchlist", "planned"];
+/// The plugin whose headlines the Stage offers in the morning.
+const MORNING_PLUGIN: &str = "tv.lounge.feeds";
+/// When the Stage offers the morning's headline, and when tonight's pick, in the TV's hours.
+const MORNING: std::ops::Range<u32> = 6..11;
+const EVENING: std::ops::Range<u32> = 18..23;
+const DAY_MS: i64 = 86_400_000;
+
+/// Every switched-on plugin's watchlist in one: newest first, each title once, leaving out what
+/// was hidden or marked as watched.
+pub(crate) fn watchlist(state: &State) -> Vec<&Item> {
+    let graph = &state.graph;
+    let sources: Vec<String> = state.plugins.iter().filter(|p| p.enabled).map(|p| format!("plugin:{}", p.id)).collect();
+    let mut items: Vec<&Item> = graph
+        .items()
+        .filter(|it| sources.contains(&it.source) && it.row.as_deref().is_some_and(|row| WATCHLIST_ROWS.contains(&row)))
+        .filter(|it| !graph.is_hidden(&it.id) && !graph.is_watched(it))
+        .collect();
+    items.sort_by(|a, b| b.added_ms.cmp(&a.added_ms).then_with(|| b.weight.cmp(&a.weight)).then_with(|| a.title.cmp(&b.title)).then_with(|| a.id.cmp(&b.id)));
+    let mut seen = HashSet::new();
+    items.retain(|it| seen.insert(it.title.trim().to_lowercase()));
+    items
+}
+
+/// One title from the watchlist for the day, the same all day and another the next.
+pub(crate) fn tonights_pick<'a>(watchlist: &[&'a Item], now: i64) -> Option<&'a Item> {
+    if watchlist.is_empty() {
+        return None;
+    }
+    // Ordered by id, so a title added to the list does not change the day's pick.
+    let mut by_id: Vec<&Item> = watchlist.to_vec();
+    by_id.sort_by(|a, b| a.id.cmp(&b.id));
+    let day = now.div_euclid(DAY_MS) as u64;
+    let at = (day.wrapping_mul(0x9E37_79B9_7F4A_7C15) >> 32) as usize % by_id.len();
+    Some(by_id[at])
+}
+
+/// The newest headline with a picture, from a switched-on news plugin.
+fn morning_headline(state: &State) -> Option<&Item> {
+    state.plugins.iter().find(|p| p.enabled && p.id == MORNING_PLUGIN)?;
+    let source = format!("plugin:{MORNING_PLUGIN}");
+    let graph = &state.graph;
+    graph
+        .items()
+        .filter(|it| it.source == source && !graph.is_hidden(&it.id) && (it.artwork.landscape.is_some() || it.artwork.hero.is_some()))
+        .max_by(|a, b| a.added_ms.cmp(&b.added_ms).then_with(|| b.id.cmp(&a.id)))
+}
+
+/// What the Stage shows: its usual titles, and where there is room, the morning's headline or
+/// tonight's pick by the hour.
+pub(crate) fn stage_items(state: &State, now: i64, hour_local: u32) -> Vec<&Item> {
+    let mut items = state.graph.stage_candidates(STAGE_CAP);
+    if items.len() >= STAGE_CAP || state.graph.layout.apps_only {
+        return items;
+    }
+    let moment = if MORNING.contains(&hour_local) {
+        morning_headline(state)
+    } else if EVENING.contains(&hour_local) {
+        tonights_pick(&watchlist(state), now)
+    } else {
+        None
+    };
+    if let Some(it) = moment.filter(|it| !items.iter().any(|kept| kept.id == it.id)) {
+        // After what was being watched, which stays first.
+        let at = items.len().min(1);
+        items.insert(at, it);
+    }
+    items
+}
+
+/// What the Stage calls a title it shows for the time of day, if it is one.
+fn moment_category(state: &State, it: &Item, now: i64, hour_local: u32) -> Option<String> {
+    if MORNING.contains(&hour_local) && it.source == format!("plugin:{MORNING_PLUGIN}") {
+        // Translators: above a headline the Stage shows in the morning.
+        return Some(t!("This morning"));
+    }
+    if EVENING.contains(&hour_local) && tonights_pick(&watchlist(state), now).is_some_and(|pick| pick.id == it.id) {
+        return Some(t!("Tonight's pick"));
+    }
+    None
+}
+
 fn build_stage(state: &State, index: &BuildIndex, now: i64, hour_local: u32, config: &CoreConfig) -> Stage {
     let graph = &state.graph;
     let candidates = &index.stage;
     let mut spotlights = Vec::with_capacity(candidates.len() + 1);
     let mut strip = Vec::with_capacity(candidates.len() + 1);
     for &it in candidates {
-        spotlights.push(spotlight_for(graph, index, it, now, hour_local));
+        let mut spotlight = spotlight_for(graph, index, it, now, hour_local);
+        if let Some(category) = moment_category(state, it, now, hour_local) {
+            spotlight.category = category;
+        }
+        spotlights.push(spotlight);
         let kind = if it.kind == ItemKind::App { TileKind::AppBanner } else { TileKind::Landscape };
         let tile = if it.kind == ItemKind::Channel { live_tile(graph, index.airing(it), it, now) } else { provided(tile_for(graph, it, kind), graph, index, it) };
         strip.push(tile);
@@ -1994,6 +2119,68 @@ mod tests {
         s.lost = None;
         assert!(!merged_dismissals(&s, incoming).contains("notice:lost:home:1"));
         assert!(is_lost_notice("notice:lost:home:1") && !is_lost_notice("notice:plugins"));
+    }
+
+    fn plugin_on(id: &str) -> crate::plugins::PluginEntry {
+        crate::plugins::PluginEntry { id: id.into(), manifest: lounge_plugin_api::Manifest { id: id.into(), name: id.into(), ..Default::default() }, enabled: true }
+    }
+
+    /// A title `plugin` put in its row `row`, added `added` ms after 1970.
+    fn listed(plugin: &str, row: &str, id: &str, title: &str, added: i64) -> Item {
+        let mut it = Item::content(&format!("plugin:{plugin}:{id}"), ItemKind::Program, &format!("plugin:{plugin}"), title, DeepLink::None);
+        it.row = Some(row.into());
+        it.added_ms = Some(added);
+        it
+    }
+
+    #[test]
+    fn every_watchlist_is_one_row_led_by_tonight_s_pick() {
+        let mut g = Graph::default();
+        g.replace_source("plugin:tv.lounge.trakt", vec![listed("tv.lounge.trakt", "watchlist", "a", "Arrival", 3), listed("tv.lounge.trakt", "upnext", "b", "Not a plan", 9)]);
+        g.replace_source("plugin:tv.lounge.simkl", vec![listed("tv.lounge.simkl", "planned", "c", "Big Fish", 2), listed("tv.lounge.simkl", "planned", "d", "arrival ", 1)]);
+        g.replace_source("plugin:tv.lounge.off", vec![listed("tv.lounge.off", "watchlist", "e", "Off", 5)]);
+        let mut off = plugin_on("tv.lounge.off");
+        off.enabled = false;
+        let s = state(g, vec![plugin_on("tv.lounge.trakt"), plugin_on("tv.lounge.simkl"), off]);
+        // Newest first, each title once, from the plugins that are on.
+        assert_eq!(watchlist(&s).iter().map(|it| it.title.as_str()).collect::<Vec<_>>(), ["Arrival", "Big Fish"]);
+        let row = build(&s, &config(), 0).rows.into_iter().find(|r| r.id == "watchlist").expect("a watchlist row");
+        assert_eq!(row.title, "Your watchlist");
+        assert_eq!(row.tiles.len(), 2);
+        assert_eq!(row.tiles[0].subtitle.as_deref(), Some("Tonight's pick"));
+        assert_eq!(Some(row.tiles[0].id.as_str()), tonights_pick(&watchlist(&s), now_ms()).map(|it| it.id.as_str()));
+        // The pick holds all day and moves on over the days.
+        let list = watchlist(&s);
+        let day = 20_000 * DAY_MS;
+        assert_eq!(tonights_pick(&list, day).unwrap().id, tonights_pick(&list, day + DAY_MS - 1).unwrap().id);
+        assert!((0..10).map(|d| tonights_pick(&list, day + d * DAY_MS).unwrap().id.clone()).collect::<HashSet<_>>().len() == 2);
+        // Nothing to watch later is no row.
+        let empty = state(Graph::default(), vec![plugin_on("tv.lounge.trakt")]);
+        assert!(build(&empty, &config(), 0).rows.iter().all(|r| r.id != "watchlist"));
+    }
+
+    #[test]
+    fn the_stage_offers_a_headline_in_the_morning_and_tonight_s_pick_in_the_evening() {
+        let mut g = Graph::default();
+        let mut news = listed(MORNING_PLUGIN, "all", "n1", "Headline", 7);
+        news.artwork.landscape = Some("/art/n1.jpg".into());
+        let mut older = listed(MORNING_PLUGIN, "all", "n0", "Older", 6);
+        older.artwork.landscape = Some("/art/n0.jpg".into());
+        g.replace_source(&format!("plugin:{MORNING_PLUGIN}"), vec![news, older, listed(MORNING_PLUGIN, "all", "n2", "No picture", 9)]);
+        g.replace_source("plugin:tv.lounge.trakt", vec![listed("tv.lounge.trakt", "watchlist", "a", "Arrival", 3)]);
+        g.upsert(resume("tv:1", "tv.app", 1_000));
+        let s = state(g, vec![plugin_on(MORNING_PLUGIN), plugin_on("tv.lounge.trakt")]);
+        let ids = |hour: u32| stage_items(&s, now_ms(), hour).iter().map(|it| it.id.clone()).collect::<Vec<_>>();
+        assert_eq!(ids(8)[..2], ["tv:1".to_string(), format!("plugin:{MORNING_PLUGIN}:n1")]);
+        assert_eq!(ids(20)[..2], ["tv:1", "plugin:tv.lounge.trakt:a"]);
+        assert!(ids(14).iter().all(|id| id.starts_with("tv:") || id.starts_with("app:")));
+        let index_hour = |hour: u32| {
+            let icon = |_: &str| None;
+            let index = BuildIndex::new(&s, now_ms(), hour, &icon);
+            build_stage(&s, &index, now_ms(), hour, &config()).spotlights.into_iter().map(|spot| spot.category).collect::<Vec<_>>()
+        };
+        assert_eq!(index_hour(8)[1], "This morning");
+        assert_eq!(index_hour(20)[1], "Tonight's pick");
     }
 
     #[test]

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="this_tv_storage_title">Pamięć</string>
+    <string name="this_tv_storage_free">Wolne: %1$s</string>
+    <string name="this_tv_storage_subtitle">Usuwa pliki, które aplikacje trzymają, by szybciej się uruchamiać. OK je zwalnia.</string>
+    <string name="this_tv_storage_needs_power">Zwolnienie miejsca wymaga Power Setup. OK je otwiera.</string>
+    <string name="this_tv_storage_freeing">Zwalnianie…</string>
+    <string name="this_tv_storage_freed">Zwolniono %1$s</string>
+    <string name="this_tv_storage_nothing">Nie było czego zwolnić.</string>
+    <string name="this_tv_size_gb">%1$s GB</string>
+    <string name="this_tv_size_mb">%1$s MB</string>
+    <string name="this_tv_speed_title">Test szybkości</string>
+    <string name="this_tv_speed_subtitle">Pobiera plik testowy z Cloudflare, by sprawdzić, jak szybko docierają strumienie</string>
+    <string name="this_tv_speed_signal">Sygnał %1$d%%</string>
+    <string name="this_tv_speed_testing">Testowanie…</string>
+    <string name="this_tv_speed_mbps">%1$s Mb/s</string>
+    <string name="this_tv_speed_4k">Wystarczy na 4K</string>
+    <string name="this_tv_speed_hd">Wystarczy na HD, ale 4K może się zacinać</string>
+    <string name="this_tv_speed_sd">Wystarczy na SD, ale HD może się zacinać</string>
+    <string name="this_tv_speed_slow">Wolno: większość strumieni będzie się zacinać</string>
+    <string name="this_tv_speed_failed">Test się nie zakończył. Sprawdź połączenie i spróbuj ponownie.</string>
+    <string name="this_tv_usage_title">Czas przed ekranem</string>
+    <string name="this_tv_usage_subtitle">Jak długo telewizor był używany przez ostatnie 7 dni. OK pokazuje aplikacje, które go zajęły.</string>
+    <string name="this_tv_usage_needs_access">Wymaga dostępu do danych o użyciu. OK otwiera Power Setup.</string>
+    <string name="this_tv_usage_hours">%1$d godz. %2$d min</string>
+    <string name="this_tv_usage_minutes">%1$d min</string>
+    <string name="this_tv_usage_none">Jeszcze nic</string>
+</resources>

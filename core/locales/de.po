@@ -392,6 +392,10 @@ msgid "Games"
 msgstr "Spiele"
 
 #: lounge-core/src/engine.rs
+msgid "Your watchlist"
+msgstr "Deine Merkliste"
+
+#: lounge-core/src/engine.rs
 msgid "Live now"
 msgstr "Jetzt live"
 
@@ -576,6 +580,11 @@ msgstr "TV-Daten erlauben"
 msgid "See what you were watching"
 msgstr "Sieh, was du zuletzt geschaut hast"
 
+#. under one title in the watchlist row, chosen for this evening and changed each day.
+#: lounge-core/src/engine.rs
+msgid "Tonight's pick"
+msgstr "Tipp für heute Abend"
+
 #. {plugin} is a plugin's name. The tile opens the plugin's page so it can be turned on.
 #: lounge-core/src/engine.rs
 msgid "Set up {plugin}"
@@ -679,6 +688,11 @@ msgstr "Folge {episode}: {title}"
 #: lounge-core/src/engine.rs
 msgid "Season {season}: {title}"
 msgstr "Staffel {season}: {title}"
+
+#. above a headline the Stage shows in the morning.
+#: lounge-core/src/engine.rs
+msgid "This morning"
+msgstr "Heute Morgen"
 
 #: lounge-core/src/engine.rs
 msgid "All apps"
@@ -820,6 +834,14 @@ msgid "Opened {n} day ago"
 msgid_plural "Opened {n} days ago"
 msgstr[0] "Vor {n} Tag geöffnet"
 msgstr[1] "Vor {n} Tagen geöffnet"
+
+#: lounge-core/src/engine.rs
+msgid "Kids mode's time is up for now."
+msgstr "Die Zeit im Kindermodus ist fürs Erste um."
+
+#: lounge-core/src/kids.rs
+msgid "Kids mode can't use that time."
+msgstr "Diese Zeit kann der Kindermodus nicht verwenden."
 
 #: lounge-core/src/kids.rs
 msgid "A code is four arrow presses."
@@ -1217,11 +1239,3 @@ msgstr "{first} und {last}"
 msgctxt "decimal mark"
 msgid "."
 msgstr ","
-
-#: lounge-core/src/engine.rs
-msgid "Kids mode's time is up for now."
-msgstr "Die Zeit im Kindermodus ist fürs Erste um."
-
-#: lounge-core/src/kids.rs
-msgid "Kids mode can't use that time."
-msgstr "Diese Zeit kann der Kindermodus nicht verwenden."

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="this_tv_storage_title">Stockage</string>
+    <string name="this_tv_storage_free">%1$s libres</string>
+    <string name="this_tv_storage_subtitle">Efface les fichiers que les apps gardent pour démarrer plus vite. OK les libère.</string>
+    <string name="this_tv_storage_needs_power">Libérer de l’espace demande Power Setup. OK l’ouvre.</string>
+    <string name="this_tv_storage_freeing">Libération…</string>
+    <string name="this_tv_storage_freed">%1$s libérés</string>
+    <string name="this_tv_storage_nothing">Il n’y avait rien à libérer.</string>
+    <string name="this_tv_size_gb">%1$s Go</string>
+    <string name="this_tv_size_mb">%1$s Mo</string>
+    <string name="this_tv_speed_title">Test de débit</string>
+    <string name="this_tv_speed_subtitle">Télécharge un fichier de test depuis Cloudflare pour voir à quelle vitesse arrivent les flux</string>
+    <string name="this_tv_speed_signal">Signal %1$d %%</string>
+    <string name="this_tv_speed_testing">Test en cours…</string>
+    <string name="this_tv_speed_mbps">%1$s Mbit/s</string>
+    <string name="this_tv_speed_4k">Suffisant pour la 4K</string>
+    <string name="this_tv_speed_hd">Suffisant pour la HD, mais la 4K peut saccader</string>
+    <string name="this_tv_speed_sd">Suffisant pour la SD, mais la HD peut saccader</string>
+    <string name="this_tv_speed_slow">Lent : la plupart des flux vont saccader</string>
+    <string name="this_tv_speed_failed">Le test n’a pas abouti. Vérifiez la connexion, puis réessayez.</string>
+    <string name="this_tv_usage_title">Temps d’écran</string>
+    <string name="this_tv_usage_subtitle">Combien de temps la TV a servi ces 7 derniers jours. OK montre les apps qui l’ont pris.</string>
+    <string name="this_tv_usage_needs_access">Demande l’accès aux données d’utilisation. OK ouvre Power Setup.</string>
+    <string name="this_tv_usage_hours">%1$d h %2$d min</string>
+    <string name="this_tv_usage_minutes">%1$d min</string>
+    <string name="this_tv_usage_none">Rien pour l’instant</string>
+</resources>
