@@ -253,13 +253,13 @@ internal fun Lockup(lamp: State<Float>) {
             drawSpill(SpillMask.soft, sofa, 640.dp.toPx(), 460.dp.toPx(), colors.houselight, 0.42f * colors.spillScale * lamp.value)
         },
     ) {
-        SofaMark(168.dp, large = true, holiday = rememberHoliday(LocalHolidayMarks.current), modifier = Modifier.alignBy { (it.measuredHeight * SEAT).roundToInt() })
-        Spacer(Modifier.width(42.dp))
-        Text(
-            "Lounge",
+        AegisLockup(
+            markHeight = 132.dp,
+            gap = 42.dp,
             style = LoungeTheme.typography.displayXl.copy(fontSize = 90.sp, lineHeight = 90.sp, letterSpacing = (-0.01).em),
             color = colors.limelight,
-            modifier = Modifier.alignByBaseline().semantics { heading() },
+            modifier = Modifier.semantics(mergeDescendants = true) { heading() },
+            loop = true,
         )
     }
 }

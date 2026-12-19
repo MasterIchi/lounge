@@ -410,7 +410,7 @@ internal fun KidsRestScreen(rest: KidsRest, visibleState: MutableTransitionState
             contentAlignment = Alignment.Center,
         ) {
             Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.widthIn(max = 1100.dp).padding(horizontal = 64.dp)) {
-                SofaMark(168.dp, large = true, holiday = null, kids = true)
+                AegisMark(168.dp)
                 Spacer(Modifier.height(48.dp))
                 Text(line, style = LoungeTheme.typography.displayL, color = colors.limelight, textAlign = TextAlign.Center, modifier = Modifier.semantics { heading(); liveRegion = LiveRegionMode.Polite })
                 Spacer(Modifier.height(56.dp))
