@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="this_tv_storage_title">Spațiu de stocare</string>
+    <string name="this_tv_storage_free">%1$s liberi</string>
+    <string name="this_tv_storage_subtitle">Șterge fișierele pe care aplicațiile le păstrează ca să pornească mai repede. OK le eliberează.</string>
+    <string name="this_tv_storage_needs_power">Eliberarea spațiului are nevoie de Power Setup. OK îl deschide.</string>
+    <string name="this_tv_storage_freeing">Se eliberează…</string>
+    <string name="this_tv_storage_freed">S-au eliberat %1$s</string>
+    <string name="this_tv_storage_nothing">Nu era nimic de eliberat.</string>
+    <string name="this_tv_size_gb">%1$s GB</string>
+    <string name="this_tv_size_mb">%1$s MB</string>
+    <string name="this_tv_speed_title">Test de viteză</string>
+    <string name="this_tv_speed_subtitle">Descarcă un fișier de test de la Cloudflare ca să vadă cât de repede vin streamurile</string>
+    <string name="this_tv_speed_signal">Semnal %1$d%%</string>
+    <string name="this_tv_speed_testing">Se testează…</string>
+    <string name="this_tv_speed_mbps">%1$s Mbps</string>
+    <string name="this_tv_speed_4k">Suficient pentru 4K</string>
+    <string name="this_tv_speed_hd">Suficient pentru HD, dar 4K se poate bloca</string>
+    <string name="this_tv_speed_sd">Suficient pentru SD, dar HD se poate bloca</string>
+    <string name="this_tv_speed_slow">Lent: majoritatea streamurilor se vor bloca</string>
+    <string name="this_tv_speed_failed">Testul nu s-a terminat. Verifică conexiunea, apoi încearcă din nou.</string>
+    <string name="this_tv_usage_title">Timp petrecut la ecran</string>
+    <string name="this_tv_usage_subtitle">Cât a fost folosit televizorul în ultimele 7 zile. OK arată aplicațiile care l-au ocupat.</string>
+    <string name="this_tv_usage_needs_access">Are nevoie de acces la utilizare. OK deschide Power Setup.</string>
+    <string name="this_tv_usage_hours">%1$d h %2$d min</string>
+    <string name="this_tv_usage_minutes">%1$d min</string>
+    <string name="this_tv_usage_none">Nimic încă</string>
+</resources>

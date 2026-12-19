@@ -392,6 +392,10 @@ msgid "Games"
 msgstr "Jocuri"
 
 #: lounge-core/src/engine.rs
+msgid "Your watchlist"
+msgstr "Lista ta de vizionat"
+
+#: lounge-core/src/engine.rs
 msgid "Live now"
 msgstr "În direct"
 
@@ -588,6 +592,11 @@ msgstr "Programul TV"
 msgid "See what you were watching"
 msgstr "Vedeți ce urmăreați"
 
+#. under one title in the watchlist row, chosen for this evening and changed each day.
+#: lounge-core/src/engine.rs
+msgid "Tonight's pick"
+msgstr "Pentru diseară"
+
 #. {plugin} is a plugin's name. The tile opens the plugin's page so it can be turned on.
 #: lounge-core/src/engine.rs
 msgid "Set up {plugin}"
@@ -691,6 +700,11 @@ msgstr "Episodul {episode}: {title}"
 #: lounge-core/src/engine.rs
 msgid "Season {season}: {title}"
 msgstr "Sezonul {season}: {title}"
+
+#. above a headline the Stage shows in the morning.
+#: lounge-core/src/engine.rs
+msgid "This morning"
+msgstr "În această dimineață"
 
 #: lounge-core/src/engine.rs
 msgid "All apps"
@@ -839,6 +853,14 @@ msgid_plural "Opened {n} days ago"
 msgstr[0] "Deschis acum {n} zi"
 msgstr[1] "Deschis acum {n} zile"
 msgstr[2] "Deschis acum {n} de zile"
+
+#: lounge-core/src/engine.rs
+msgid "Kids mode's time is up for now."
+msgstr "Timpul din Modul copii s-a terminat deocamdată."
+
+#: lounge-core/src/kids.rs
+msgid "Kids mode can't use that time."
+msgstr "Modul copii nu poate folosi acest timp."
 
 #: lounge-core/src/kids.rs
 msgid "A code is four arrow presses."
@@ -1236,11 +1258,3 @@ msgstr "{first} și {last}"
 msgctxt "decimal mark"
 msgid "."
 msgstr ","
-
-#: lounge-core/src/engine.rs
-msgid "Kids mode's time is up for now."
-msgstr "Timpul din Modul copii s-a terminat deocamdată."
-
-#: lounge-core/src/kids.rs
-msgid "Kids mode can't use that time."
-msgstr "Modul copii nu poate folosi acest timp."

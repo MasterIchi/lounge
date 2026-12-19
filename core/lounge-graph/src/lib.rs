@@ -441,10 +441,11 @@ impl Default for Layout {
 }
 
 impl Layout {
-    pub const DEFAULT_ROWS: [&'static str; 5] = [
+    pub const DEFAULT_ROWS: [&'static str; 6] = [
         "continue",
         "apps",
         "games",
+        "watchlist",
         "live",
         "tvcontrols",
     ];
@@ -643,7 +644,7 @@ impl Graph {
     }
 
     /// Whether the person marked this as watched and has not watched it since.
-    fn is_watched(&self, it: &Item) -> bool {
+    pub fn is_watched(&self, it: &Item) -> bool {
         self.layout.watched.get(&it.id) == Some(&it.last_used_ms.unwrap_or(0))
     }
 

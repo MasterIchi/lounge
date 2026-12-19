@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="this_tv_storage_title">Úložiště</string>
+    <string name="this_tv_storage_free">Volné: %1$s</string>
+    <string name="this_tv_storage_subtitle">Vymaže soubory, které si aplikace ukládají pro rychlejší spuštění. OK je uvolní.</string>
+    <string name="this_tv_storage_needs_power">Uvolnění místa potřebuje Power Setup. OK ho otevře.</string>
+    <string name="this_tv_storage_freeing">Uvolňuji…</string>
+    <string name="this_tv_storage_freed">Uvolněno %1$s</string>
+    <string name="this_tv_storage_nothing">Nebylo co uvolnit.</string>
+    <string name="this_tv_size_gb">%1$s GB</string>
+    <string name="this_tv_size_mb">%1$s MB</string>
+    <string name="this_tv_speed_title">Test rychlosti</string>
+    <string name="this_tv_speed_subtitle">Stáhne testovací soubor z Cloudflare a zjistí, jak rychle mohou streamy přicházet</string>
+    <string name="this_tv_speed_signal">Signál %1$d %%</string>
+    <string name="this_tv_speed_testing">Testuji…</string>
+    <string name="this_tv_speed_mbps">%1$s Mb/s</string>
+    <string name="this_tv_speed_4k">Stačí na 4K</string>
+    <string name="this_tv_speed_hd">Stačí na HD, ale 4K se může sekat</string>
+    <string name="this_tv_speed_sd">Stačí na SD, ale HD se může sekat</string>
+    <string name="this_tv_speed_slow">Pomalé: většina streamů se bude sekat</string>
+    <string name="this_tv_speed_failed">Test nedoběhl. Zkontrolujte připojení a zkuste to znovu.</string>
+    <string name="this_tv_usage_title">Čas u obrazovky</string>
+    <string name="this_tv_usage_subtitle">Jak dlouho byla televize používána za posledních 7 dní. OK ukáže aplikace, které ho zabraly.</string>
+    <string name="this_tv_usage_needs_access">Potřebuje přístup k využití. OK otevře Power Setup.</string>
+    <string name="this_tv_usage_hours">%1$d h %2$d min</string>
+    <string name="this_tv_usage_minutes">%1$d min</string>
+    <string name="this_tv_usage_none">Zatím nic</string>
+</resources>

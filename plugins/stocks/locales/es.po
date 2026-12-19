@@ -1,0 +1,48 @@
+# Lounge, stocks: es
+#
+msgid ""
+msgstr ""
+"Language: es\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/lib.rs
+msgid "Stock prices"
+msgstr "Cotizaciones"
+
+#: src/lib.rs
+msgid "What the shares and indexes you follow cost now and how each moved since the last close, from Yahoo Finance."
+msgstr "Lo que cuestan ahora las acciones e índices que sigues y cuánto se movieron desde el último cierre, de Yahoo Finance."
+
+#: src/lib.rs
+msgid "Stock prices from Yahoo Finance"
+msgstr "Cotizaciones de Yahoo Finance"
+
+#: src/lib.rs
+msgid "Symbols"
+msgstr "Símbolos"
+
+#: src/lib.rs
+msgid "Tickers with commas between them, as in AAPL, MSFT, ^GSPC. Other markets add their exchange, as in VOD.L or SAP.DE. Left empty, five large indexes are shown."
+msgstr "Tickers separados por comas, como AAPL, MSFT, ^GSPC. Otros mercados añaden su bolsa, como VOD.L o SAP.DE. Si se deja vacío, se muestran cinco grandes índices."
+
+#: src/lib.rs
+msgid "{service} knows none of the symbols named in this plugin's settings. Use tickers with commas between them, as in AAPL, MSFT."
+msgstr "{service} no conoce ninguno de los símbolos de los ajustes de este plugin. Usa tickers separados por comas, como AAPL, MSFT."
+
+#. a price and how far it moved since the last close, as in "$195.30, −1.25%". {direction} is a plus or minus sign, or nothing.
+#: src/lib.rs
+msgid "{price}, {direction}{change}%"
+msgstr "{price}, {direction}{change} %"
+
+#. how a price is written, as in $195.30. {sign} is the currency's sign and {amount} the number.
+#: src/lib.rs
+msgctxt "price"
+msgid "{sign}{amount}"
+msgstr "{sign}{amount}"
+
+#. one thousand as the language writes it, such as 1.000 or 1 000. Prices set off their thousands the same way.
+#: src/lib.rs
+msgctxt "a number"
+msgid "1,000"
+msgstr "1.000"

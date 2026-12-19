@@ -1,0 +1,47 @@
+# Lounge, nextcloud: ro
+#
+msgid ""
+msgstr ""
+"Language: ro\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100>0 && n%100<20)) ? 1 : 2);\n"
+
+#: src/lib.rs
+msgid "The videos in a folder on your Nextcloud as a row, played in a player app such as VLC, and its photos as the screensaver."
+msgstr "Videoclipurile dintr-un dosar de pe Nextcloud ca rând, redate într-o aplicație precum VLC, și fotografiile ca screensaver."
+
+#: src/lib.rs
+msgid "Videos on Nextcloud"
+msgstr "Videoclipuri pe Nextcloud"
+
+#: src/lib.rs
+msgid "Server address"
+msgstr "Adresa serverului"
+
+#: src/lib.rs
+msgid "Like https://cloud.example.com, or http://192.168.0.10/nextcloud"
+msgstr "De exemplu https://cloud.example.com sau http://192.168.0.10/nextcloud"
+
+#: src/lib.rs
+msgid "Username"
+msgstr "Nume de utilizator"
+
+#: src/lib.rs
+msgid "Password"
+msgstr "Parolă"
+
+#: src/lib.rs
+msgid "An app password, made in Nextcloud under Personal settings, then Security, then Devices & sessions."
+msgstr "O parolă de aplicație, creată în Nextcloud la Setări personale, apoi Securitate, apoi Dispozitive și sesiuni."
+
+#: src/lib.rs
+msgid "Folder"
+msgstr "Dosar"
+
+#: src/lib.rs
+msgid "The folder to show, and the folders inside it, as in Photos or Media/Holidays. Left empty, all your files."
+msgstr "Dosarul de afișat, cu dosarele din el, de exemplu Photos sau Media/Holidays. Gol, toate fișierele tale."
+
+#: src/lib.rs
+msgid "Nextcloud turned down the username or app password. Check them in the plugin's settings."
+msgstr "Nextcloud a refuzat numele de utilizator sau parola de aplicație. Verifică-le în setările pluginului."

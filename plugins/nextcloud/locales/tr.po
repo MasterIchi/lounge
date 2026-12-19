@@ -1,0 +1,47 @@
+# Lounge, nextcloud: tr
+#
+msgid ""
+msgstr ""
+"Language: tr\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/lib.rs
+msgid "The videos in a folder on your Nextcloud as a row, played in a player app such as VLC, and its photos as the screensaver."
+msgstr "Nextcloud'unuzdaki bir klasörün videoları bir sıra olarak, VLC gibi bir oynatıcıda oynatılır; fotoğrafları da ekran koruyucu olur."
+
+#: src/lib.rs
+msgid "Videos on Nextcloud"
+msgstr "Nextcloud'daki videolar"
+
+#: src/lib.rs
+msgid "Server address"
+msgstr "Sunucu adresi"
+
+#: src/lib.rs
+msgid "Like https://cloud.example.com, or http://192.168.0.10/nextcloud"
+msgstr "https://cloud.example.com veya http://192.168.0.10/nextcloud gibi"
+
+#: src/lib.rs
+msgid "Username"
+msgstr "Kullanıcı adı"
+
+#: src/lib.rs
+msgid "Password"
+msgstr "Şifre"
+
+#: src/lib.rs
+msgid "An app password, made in Nextcloud under Personal settings, then Security, then Devices & sessions."
+msgstr "Nextcloud'da Kişisel ayarlar, Güvenlik, Aygıtlar ve oturumlar altında oluşturulan bir uygulama parolası."
+
+#: src/lib.rs
+msgid "Folder"
+msgstr "Klasör"
+
+#: src/lib.rs
+msgid "The folder to show, and the folders inside it, as in Photos or Media/Holidays. Left empty, all your files."
+msgstr "Gösterilecek klasör ve içindeki klasörler, örneğin Photos veya Media/Holidays. Boş bırakılırsa tüm dosyalarınız."
+
+#: src/lib.rs
+msgid "Nextcloud turned down the username or app password. Check them in the plugin's settings."
+msgstr "Nextcloud kullanıcı adını veya uygulama parolasını kabul etmedi. Eklentinin ayarlarından kontrol edin."

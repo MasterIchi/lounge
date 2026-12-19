@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="this_tv_storage_title">Penyimpanan</string>
+    <string name="this_tv_storage_free">%1$s kosong</string>
+    <string name="this_tv_storage_subtitle">Menghapus file yang disimpan aplikasi agar terbuka lebih cepat. OK mengosongkannya.</string>
+    <string name="this_tv_storage_needs_power">Mengosongkan ruang perlu Power Setup. OK membukanya.</string>
+    <string name="this_tv_storage_freeing">Mengosongkan…</string>
+    <string name="this_tv_storage_freed">%1$s dikosongkan</string>
+    <string name="this_tv_storage_nothing">Tidak ada yang perlu dikosongkan.</string>
+    <string name="this_tv_size_gb">%1$s GB</string>
+    <string name="this_tv_size_mb">%1$s MB</string>
+    <string name="this_tv_speed_title">Tes kecepatan</string>
+    <string name="this_tv_speed_subtitle">Mengunduh file uji dari Cloudflare untuk melihat seberapa cepat streaming masuk</string>
+    <string name="this_tv_speed_signal">Sinyal %1$d%%</string>
+    <string name="this_tv_speed_testing">Menguji…</string>
+    <string name="this_tv_speed_mbps">%1$s Mbps</string>
+    <string name="this_tv_speed_4k">Cukup untuk 4K</string>
+    <string name="this_tv_speed_hd">Cukup untuk HD, tetapi 4K mungkin tersendat</string>
+    <string name="this_tv_speed_sd">Cukup untuk SD, tetapi HD mungkin tersendat</string>
+    <string name="this_tv_speed_slow">Lambat: kebanyakan streaming akan tersendat</string>
+    <string name="this_tv_speed_failed">Tes tidak selesai. Periksa koneksi, lalu coba lagi.</string>
+    <string name="this_tv_usage_title">Waktu layar</string>
+    <string name="this_tv_usage_subtitle">Berapa lama TV dipakai dalam 7 hari terakhir. OK menampilkan aplikasi yang memakainya.</string>
+    <string name="this_tv_usage_needs_access">Perlu akses penggunaan. OK membuka Power Setup.</string>
+    <string name="this_tv_usage_hours">%1$d j %2$d mnt</string>
+    <string name="this_tv_usage_minutes">%1$d mnt</string>
+    <string name="this_tv_usage_none">Belum ada</string>
+</resources>

@@ -48,7 +48,9 @@ server knows and what you tell it, and keeps all of that on the TV.
 
 **The Stage.** The top of the screen shows one thing at a time, with a strip of the next few
 under it. No app gets more than half of those places while another has something to continue.
-Move down into the rows and the Stage shrinks to a band with the title still on it.
+Move down into the rows and the Stage shrinks to a band with the title still on it. Where the
+strip has room, it follows the day: the newest headline from News feeds in the morning, and
+tonight's pick from your watchlist in the evening.
 
 <p align="center">
   <img src="docs/screenshots/home.png" width="49%" alt="The home screen with the Stage up: a still from Static Bloom large on the right, its magenta light on the wall and the Continue button, the title, year and director on the left, and a strip of what to watch next along the bottom">
@@ -59,7 +61,9 @@ Move down into the rows and the Stage shrinks to a band with the title still on 
 and plugins. Your apps holds the apps you pin, in your order, then the five you opened last (or
 ten, fifteen or none). Games get a row of their own, marked when a controller is connected.
 Plugins add rows too: one for each Plex, Jellyfin or Emby library, each Moonlight PC, or each
-Home Assistant room you give one. Empty rows stay off the screen.
+Home Assistant room you give one. Your watchlist gathers what Trakt and Simkl keep for later into
+one row, each title once, led by tonight's pick, a different one each day. Empty rows stay off
+the screen.
 
 Settings, Rows lists every row the home could show: OK shows or hides one, and holding OK picks
 it up to move. It also lists each app and plugin that Continue watching draws on, with how many
@@ -179,8 +183,11 @@ changed in plain words and puts it right through Power Setup, or says what to do
 opens the screen for it. Don't show this again accepts the TV as it now is. Nothing you never set
 up, or undid yourself, is mentioned, and no backup carries these notes to another TV.
 
-**The TV's own settings.** Settings has rows for the TV's network screen, showing Wi-Fi or
-Ethernet, its sound screen, showing where the sound comes out, its pairing screen for remotes,
+**The TV's own settings.** Settings, This TV can test the connection's speed (a download from
+Cloudflare, only when you press it) and say whether it is enough for HD or 4K, show the Wi-Fi
+signal and how much room is left, free the space apps keep only to start faster through Power
+Setup, and show how long the TV was used this week and in which apps. Settings has rows for the
+TV's network screen, showing Wi-Fi or Ethernet, its sound screen, showing where the sound comes out, its pairing screen for remotes,
 controllers and headphones, and the rest of its settings. While sound goes to Bluetooth
 headphones or a speaker, the top bar names them. With Nearby devices allowed, the pairing row
 shows the battery of each device that reports one, and Lounge says when one runs low. Some TVs
@@ -350,7 +357,7 @@ WebAssembly will do: the interface is eight imports and ten exports with JSON in
   <img src="docs/readme/sandbox.svg" width="100%" alt="A plugin inside a sandbox. It has a store of its own, its settings and a log. Through one door it fetches from the hosts its manifest names, and what it fetches becomes tiles in rows of its own, spotlights on the Stage and channels in the guide. Android, the file system, sockets and other plugins are out of its reach: a try at them stops at the sandbox wall.">
 </p>
 
-Twenty-eight ship in the APK, written against the same SDK as anyone else's. Turn on the ones you
+Thirty-five ship in the APK, written against the same SDK as anyone else's. Turn on the ones you
 use from the phone or the TV's settings. One that needs a sign-in shows a QR code and a code on its
 page, and carries on by itself once you have signed in on your phone. If an app such as Plex or
 Jellyfin is on the TV and its plugin is off, the home offers to set it up until you do or dismiss
@@ -387,6 +394,10 @@ the offer.
 | Calendar | What is coming up in your calendars, as a row of small tiles to read, each event with its day and time and a leaf showing the date. Reads the private iCal link that Google Calendar, iCloud, Outlook and most others give, so there is nothing to sign in to; repeating events, time zones and daylight saving are worked out on the TV. Pressing a tile shows the whole event: when it ends, where it is and its notes. A week, two weeks or a month ahead, with or without all-day events. |
 | Crypto prices | What each coin costs now and how far it moved in 24 hours, as a row of small tiles to read. Name the coins by ticker or name, or leave it to the ten largest, without stablecoins. Prices in any of 24 currencies. From CoinGecko, with no account or key. |
 | News feeds | The latest headlines from the RSS, Atom and JSON feeds you name, as a row of picture tiles, newest first. A site's own address works too where the site names its feed. Pressing a headline shows the feed's summary of the article. One row for everything or a row for each feed. |
+| Stock prices | What the shares and indexes you name cost now and how far each moved since the last close, as a row of small tiles to read. Other markets by their exchange's ending, as in VOD.L. Left empty, five large indexes. From Yahoo Finance, with no account or key. |
+| Scores | The games in the leagues you follow, from the NFL, NBA and NHL to the Premier League and the Champions League: those on now first with the score, then the kick-offs to come and the final results. Only your teams' games if you name them. From ESPN, with no account or key. |
+| Prayer times | Today's five prayers and sunrise for a town you name, the next one marked, and tomorrow's once the night prayer has passed. Choose the calculation and the Asr school. From AlAdhan, with no account or key. |
+| Nextcloud | The videos in a folder on your Nextcloud, and in the folders inside it, as a row, newest first, played in a player app; its photos as the screensaver. Sign in with an app password. |
 
 Lounge has no player of its own, so a plugin that plays a stream hands it to a player app on the
 TV, such as VLC. Sound, such as a radio station, a podcast or an audiobook, goes to an audio

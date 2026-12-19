@@ -1,0 +1,47 @@
+# Lounge, nextcloud: cs
+#
+msgid ""
+msgstr ""
+"Language: cs\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n>=2 && n<=4 ? 1 : 2);\n"
+
+#: src/lib.rs
+msgid "The videos in a folder on your Nextcloud as a row, played in a player app such as VLC, and its photos as the screensaver."
+msgstr "Videa ze složky na vašem Nextcloudu jako řada, přehrávaná v aplikaci jako VLC, a fotky jako spořič obrazovky."
+
+#: src/lib.rs
+msgid "Videos on Nextcloud"
+msgstr "Videa na Nextcloudu"
+
+#: src/lib.rs
+msgid "Server address"
+msgstr "Adresa serveru"
+
+#: src/lib.rs
+msgid "Like https://cloud.example.com, or http://192.168.0.10/nextcloud"
+msgstr "Například https://cloud.example.com nebo http://192.168.0.10/nextcloud"
+
+#: src/lib.rs
+msgid "Username"
+msgstr "Uživatelské jméno"
+
+#: src/lib.rs
+msgid "Password"
+msgstr "Heslo"
+
+#: src/lib.rs
+msgid "An app password, made in Nextcloud under Personal settings, then Security, then Devices & sessions."
+msgstr "Heslo aplikace, vytvořené v Nextcloudu v Osobním nastavení, pak Zabezpečení, pak Zařízení a relace."
+
+#: src/lib.rs
+msgid "Folder"
+msgstr "Složka"
+
+#: src/lib.rs
+msgid "The folder to show, and the folders inside it, as in Photos or Media/Holidays. Left empty, all your files."
+msgstr "Složka k zobrazení i složky v ní, například Photos nebo Media/Holidays. Prázdné pole znamená všechny vaše soubory."
+
+#: src/lib.rs
+msgid "Nextcloud turned down the username or app password. Check them in the plugin's settings."
+msgstr "Nextcloud odmítl uživatelské jméno nebo heslo aplikace. Zkontrolujte je v nastavení pluginu."

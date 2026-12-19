@@ -1,0 +1,91 @@
+# Lounge, prayer: ro
+#
+msgid ""
+msgstr ""
+"Language: ro\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100>0 && n%100<20)) ? 1 : 2);\n"
+
+#: src/lib.rs
+msgid "Prayer times"
+msgstr "Orele de rugăciune"
+
+#: src/lib.rs
+msgid "Today's five prayers and sunrise for a town you name, the next one marked, from AlAdhan."
+msgstr "Cele cinci rugăciuni de azi și răsăritul pentru orașul ales, cu următoarea marcată, de la AlAdhan."
+
+#: src/lib.rs
+msgid "Town"
+msgstr "Oraș"
+
+#: src/lib.rs
+msgid "As in London or Jakarta."
+msgstr "De exemplu London sau Jakarta."
+
+#: src/lib.rs
+msgid "Country"
+msgstr "Țară"
+
+#: src/lib.rs
+msgid "Its name or its two-letter code, as in United Kingdom or GB."
+msgstr "Numele sau codul din două litere, de exemplu United Kingdom sau GB."
+
+#: src/lib.rs
+msgid "Calculation"
+msgstr "Calcul"
+
+#: src/lib.rs
+msgid "Asr"
+msgstr "Asr"
+
+#: src/lib.rs
+msgid "Standard"
+msgstr "Standard"
+
+#: src/lib.rs
+msgid "Hanafi"
+msgstr "Hanafit"
+
+#: src/lib.rs
+msgid "{service} could not find that town. Check the town and country in this plugin's settings."
+msgstr "{service} nu a găsit acest oraș. Verifică orașul și țara în setările acestui plugin."
+
+#. the time of the next prayer, as in "12:05, next".
+#: src/lib.rs
+msgid "{time}, next"
+msgstr "{time}, următoarea"
+
+#. the dawn prayer.
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Fajr"
+msgstr "Fajr"
+
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Sunrise"
+msgstr "Răsărit"
+
+#. the midday prayer.
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Dhuhr"
+msgstr "Dhuhr"
+
+#. the afternoon prayer.
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Asr"
+msgstr "Asr"
+
+#. the sunset prayer.
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Maghrib"
+msgstr "Maghrib"
+
+#. the night prayer.
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Isha"
+msgstr "Isha"

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="this_tv_storage_title">Spazio di archiviazione</string>
+    <string name="this_tv_storage_free">%1$s liberi</string>
+    <string name="this_tv_storage_subtitle">Cancella i file che le app tengono per avviarsi più in fretta. OK li libera.</string>
+    <string name="this_tv_storage_needs_power">Liberare spazio richiede Power Setup. OK lo apre.</string>
+    <string name="this_tv_storage_freeing">Liberazione…</string>
+    <string name="this_tv_storage_freed">Liberati %1$s</string>
+    <string name="this_tv_storage_nothing">Non c’era nulla da liberare.</string>
+    <string name="this_tv_size_gb">%1$s GB</string>
+    <string name="this_tv_size_mb">%1$s MB</string>
+    <string name="this_tv_speed_title">Test di velocità</string>
+    <string name="this_tv_speed_subtitle">Scarica un file di prova da Cloudflare per vedere quanto velocemente arrivano gli stream</string>
+    <string name="this_tv_speed_signal">Segnale %1$d%%</string>
+    <string name="this_tv_speed_testing">Test in corso…</string>
+    <string name="this_tv_speed_mbps">%1$s Mbps</string>
+    <string name="this_tv_speed_4k">Sufficiente per il 4K</string>
+    <string name="this_tv_speed_hd">Sufficiente per l’HD, ma il 4K può bloccarsi</string>
+    <string name="this_tv_speed_sd">Sufficiente per l’SD, ma l’HD può bloccarsi</string>
+    <string name="this_tv_speed_slow">Lenta: la maggior parte degli stream si bloccherà</string>
+    <string name="this_tv_speed_failed">Il test non è finito. Controlla la connessione e riprova.</string>
+    <string name="this_tv_usage_title">Tempo di utilizzo</string>
+    <string name="this_tv_usage_subtitle">Quanto è stata usata la TV negli ultimi 7 giorni. OK mostra le app che l’hanno occupata.</string>
+    <string name="this_tv_usage_needs_access">Serve l’accesso ai dati di utilizzo. OK apre Power Setup.</string>
+    <string name="this_tv_usage_hours">%1$d h %2$d min</string>
+    <string name="this_tv_usage_minutes">%1$d min</string>
+    <string name="this_tv_usage_none">Ancora niente</string>
+</resources>

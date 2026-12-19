@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="this_tv_storage_title">Tárhely</string>
+    <string name="this_tv_storage_free">%1$s szabad</string>
+    <string name="this_tv_storage_subtitle">Törli a fájlokat, amelyeket az alkalmazások a gyorsabb indulásért tárolnak. Az OK felszabadítja őket.</string>
+    <string name="this_tv_storage_needs_power">A hely felszabadításához Power Setup kell. Az OK megnyitja.</string>
+    <string name="this_tv_storage_freeing">Felszabadítás…</string>
+    <string name="this_tv_storage_freed">%1$s felszabadítva</string>
+    <string name="this_tv_storage_nothing">Nem volt mit felszabadítani.</string>
+    <string name="this_tv_size_gb">%1$s GB</string>
+    <string name="this_tv_size_mb">%1$s MB</string>
+    <string name="this_tv_speed_title">Sebességteszt</string>
+    <string name="this_tv_speed_subtitle">Letölt egy tesztfájlt a Cloudflare-től, hogy lássa, milyen gyorsan érkeznek a streamek</string>
+    <string name="this_tv_speed_signal">Jel: %1$d%%</string>
+    <string name="this_tv_speed_testing">Tesztelés…</string>
+    <string name="this_tv_speed_mbps">%1$s Mb/s</string>
+    <string name="this_tv_speed_4k">4K-hoz elég</string>
+    <string name="this_tv_speed_hd">HD-hez elég, de a 4K akadozhat</string>
+    <string name="this_tv_speed_sd">SD-hez elég, de a HD akadozhat</string>
+    <string name="this_tv_speed_slow">Lassú: a legtöbb stream akadozni fog</string>
+    <string name="this_tv_speed_failed">A teszt nem fejeződött be. Ellenőrizd a kapcsolatot, majd próbáld újra.</string>
+    <string name="this_tv_usage_title">Képernyőidő</string>
+    <string name="this_tv_usage_subtitle">Mennyi ideig használták a tévét az elmúlt 7 napban. Az OK megmutatja, mely alkalmazások vitték el.</string>
+    <string name="this_tv_usage_needs_access">Használati hozzáférés kell. Az OK megnyitja a Power Setupot.</string>
+    <string name="this_tv_usage_hours">%1$d ó %2$d p</string>
+    <string name="this_tv_usage_minutes">%1$d p</string>
+    <string name="this_tv_usage_none">Még semmi</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="this_tv_storage_title">Armazenamento</string>
+    <string name="this_tv_storage_free">%1$s livres</string>
+    <string name="this_tv_storage_subtitle">Apaga os arquivos que os apps guardam para abrir mais rápido. OK libera esse espaço.</string>
+    <string name="this_tv_storage_needs_power">Liberar espaço precisa do Power Setup. OK o abre.</string>
+    <string name="this_tv_storage_freeing">Liberando…</string>
+    <string name="this_tv_storage_freed">%1$s liberados</string>
+    <string name="this_tv_storage_nothing">Não havia nada para liberar.</string>
+    <string name="this_tv_size_gb">%1$s GB</string>
+    <string name="this_tv_size_mb">%1$s MB</string>
+    <string name="this_tv_speed_title">Teste de velocidade</string>
+    <string name="this_tv_speed_subtitle">Baixa um arquivo de teste da Cloudflare para ver a velocidade com que os streams chegam</string>
+    <string name="this_tv_speed_signal">Sinal %1$d%%</string>
+    <string name="this_tv_speed_testing">Testando…</string>
+    <string name="this_tv_speed_mbps">%1$s Mbps</string>
+    <string name="this_tv_speed_4k">Suficiente para 4K</string>
+    <string name="this_tv_speed_hd">Suficiente para HD, mas o 4K pode travar</string>
+    <string name="this_tv_speed_sd">Suficiente para SD, mas o HD pode travar</string>
+    <string name="this_tv_speed_slow">Lento: a maioria dos streams vai travar</string>
+    <string name="this_tv_speed_failed">O teste não terminou. Verifique a conexão e tente de novo.</string>
+    <string name="this_tv_usage_title">Tempo de tela</string>
+    <string name="this_tv_usage_subtitle">Quanto a TV foi usada nos últimos 7 dias. OK mostra os apps que ocuparam esse tempo.</string>
+    <string name="this_tv_usage_needs_access">Precisa de acesso ao uso. OK abre o Power Setup.</string>
+    <string name="this_tv_usage_hours">%1$d h %2$d min</string>
+    <string name="this_tv_usage_minutes">%1$d min</string>
+    <string name="this_tv_usage_none">Nada ainda</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Settings, This TV: the speed test, storage and screen time rows. -->
+<resources>
+    <string name="this_tv_storage_title">Storage</string>
+    <string name="this_tv_storage_free">%1$s free</string>
+    <string name="this_tv_storage_subtitle">Clears the files apps keep to start faster. OK frees them.</string>
+    <string name="this_tv_storage_needs_power">Freeing space needs Power Setup. OK opens it.</string>
+    <string name="this_tv_storage_freeing">Freeing…</string>
+    <string name="this_tv_storage_freed">Freed %1$s</string>
+    <string name="this_tv_storage_nothing">There was nothing to free.</string>
+    <string name="this_tv_size_gb">%1$s GB</string>
+    <string name="this_tv_size_mb">%1$s MB</string>
+    <string name="this_tv_speed_title">Speed test</string>
+    <string name="this_tv_speed_subtitle">Downloads a test file from Cloudflare to see how fast streams can come in</string>
+    <string name="this_tv_speed_signal">Signal %1$d%%</string>
+    <string name="this_tv_speed_testing">Testing…</string>
+    <string name="this_tv_speed_mbps">%1$s Mbps</string>
+    <string name="this_tv_speed_4k">Enough for 4K</string>
+    <string name="this_tv_speed_hd">Enough for HD, but 4K may buffer</string>
+    <string name="this_tv_speed_sd">Enough for SD, but HD may buffer</string>
+    <string name="this_tv_speed_slow">Slow: most streams will buffer</string>
+    <string name="this_tv_speed_failed">The test didn\'t finish. Check the connection, then try again.</string>
+    <string name="this_tv_usage_title">Screen time</string>
+    <string name="this_tv_usage_subtitle">How long the TV was used in the last 7 days. OK shows the apps that took it.</string>
+    <string name="this_tv_usage_needs_access">Needs usage access. OK opens Power Setup.</string>
+    <string name="this_tv_usage_hours">%1$d h %2$d min</string>
+    <string name="this_tv_usage_minutes">%1$d min</string>
+    <string name="this_tv_usage_none">Nothing yet</string>
+</resources>

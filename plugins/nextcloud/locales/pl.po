@@ -1,0 +1,47 @@
+# Lounge, nextcloud: pl
+#
+msgid ""
+msgstr ""
+"Language: pl\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: src/lib.rs
+msgid "The videos in a folder on your Nextcloud as a row, played in a player app such as VLC, and its photos as the screensaver."
+msgstr "Filmy z folderu w Twoim Nextcloud jako rząd, odtwarzane w aplikacji takiej jak VLC, a zdjęcia jako wygaszacz ekranu."
+
+#: src/lib.rs
+msgid "Videos on Nextcloud"
+msgstr "Filmy w Nextcloud"
+
+#: src/lib.rs
+msgid "Server address"
+msgstr "Adres serwera"
+
+#: src/lib.rs
+msgid "Like https://cloud.example.com, or http://192.168.0.10/nextcloud"
+msgstr "Na przykład https://cloud.example.com lub http://192.168.0.10/nextcloud"
+
+#: src/lib.rs
+msgid "Username"
+msgstr "Nazwa użytkownika"
+
+#: src/lib.rs
+msgid "Password"
+msgstr "Hasło"
+
+#: src/lib.rs
+msgid "An app password, made in Nextcloud under Personal settings, then Security, then Devices & sessions."
+msgstr "Hasło aplikacji, utworzone w Nextcloud w Ustawieniach osobistych, potem Bezpieczeństwo, potem Urządzenia i sesje."
+
+#: src/lib.rs
+msgid "Folder"
+msgstr "Folder"
+
+#: src/lib.rs
+msgid "The folder to show, and the folders inside it, as in Photos or Media/Holidays. Left empty, all your files."
+msgstr "Folder do pokazania wraz z folderami w środku, np. Photos lub Media/Holidays. Puste pole oznacza wszystkie pliki."
+
+#: src/lib.rs
+msgid "Nextcloud turned down the username or app password. Check them in the plugin's settings."
+msgstr "Nextcloud odrzucił nazwę użytkownika lub hasło aplikacji. Sprawdź je w ustawieniach wtyczki."

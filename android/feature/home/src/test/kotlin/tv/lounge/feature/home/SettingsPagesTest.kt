@@ -143,7 +143,7 @@ class SettingsPagesTest {
     @Test
     fun theTvPageOpensOnLanguage() {
         show(SettingsSection.ThisTv)
-        shows("Language")
+        shows("Language", "Speed test", "Storage", "Screen time")
         rule.onNode(isFocused()).assert(hasAnyDescendant(hasText("Language")).or(hasText("Language")))
     }
 

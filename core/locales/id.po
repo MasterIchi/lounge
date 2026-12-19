@@ -392,6 +392,10 @@ msgid "Games"
 msgstr "Game"
 
 #: lounge-core/src/engine.rs
+msgid "Your watchlist"
+msgstr "Daftar tontonan Anda"
+
+#: lounge-core/src/engine.rs
 msgid "Live now"
 msgstr "Sedang tayang"
 
@@ -564,6 +568,11 @@ msgstr "Aktifkan jadwal TV"
 msgid "See what you were watching"
 msgstr "Lihat yang tadi Anda tonton"
 
+#. under one title in the watchlist row, chosen for this evening and changed each day.
+#: lounge-core/src/engine.rs
+msgid "Tonight's pick"
+msgstr "Pilihan malam ini"
+
 #. {plugin} is a plugin's name. The tile opens the plugin's page so it can be turned on.
 #: lounge-core/src/engine.rs
 msgid "Set up {plugin}"
@@ -667,6 +676,11 @@ msgstr "Episode {episode}: {title}"
 #: lounge-core/src/engine.rs
 msgid "Season {season}: {title}"
 msgstr "Musim {season}: {title}"
+
+#. above a headline the Stage shows in the morning.
+#: lounge-core/src/engine.rs
+msgid "This morning"
+msgstr "Pagi ini"
 
 #: lounge-core/src/engine.rs
 msgid "All apps"
@@ -801,6 +815,14 @@ msgstr "Dibuka kemarin"
 msgid "Opened {n} day ago"
 msgid_plural "Opened {n} days ago"
 msgstr[0] "Dibuka {n} hari lalu"
+
+#: lounge-core/src/engine.rs
+msgid "Kids mode's time is up for now."
+msgstr "Waktu Mode anak sudah habis untuk saat ini."
+
+#: lounge-core/src/kids.rs
+msgid "Kids mode can't use that time."
+msgstr "Mode anak tidak dapat memakai waktu itu."
 
 #: lounge-core/src/kids.rs
 msgid "A code is four arrow presses."
@@ -1198,11 +1220,3 @@ msgstr "{first} dan {last}"
 msgctxt "decimal mark"
 msgid "."
 msgstr ","
-
-#: lounge-core/src/engine.rs
-msgid "Kids mode's time is up for now."
-msgstr "Waktu Mode anak sudah habis untuk saat ini."
-
-#: lounge-core/src/kids.rs
-msgid "Kids mode can't use that time."
-msgstr "Mode anak tidak dapat memakai waktu itu."

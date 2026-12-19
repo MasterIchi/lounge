@@ -945,6 +945,9 @@ fun QuickSettingsSheet(
                     focusRequester = focusFor(Overlay.Language) ?: focusFor(null),
                 )
                 networkSettings?.let { screen -> NetworkSettingsRow(screen) }
+                SpeedTestRow()
+                StorageRow()
+                ScreenTimeRow()
                 soundSettings?.let { screen ->
                     SheetRow(
                         icon = LoungeIcons.Soundbar,
@@ -1372,7 +1375,7 @@ fun ChannelsSheet(channels: List<ChannelInfo>?, onToggle: (ChannelInfo) -> Unit,
 }
 
 @Composable
-private fun DiagLine(label: String, value: String) {
+internal fun DiagLine(label: String, value: String) {
     val colors = LoungeTheme.colors
     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
         Text(label, style = LoungeTheme.typography.caption, color = colors.dust)

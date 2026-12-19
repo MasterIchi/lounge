@@ -1,0 +1,47 @@
+# Lounge, nextcloud: fil
+#
+msgid ""
+msgstr ""
+"Language: fil\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/lib.rs
+msgid "The videos in a folder on your Nextcloud as a row, played in a player app such as VLC, and its photos as the screensaver."
+msgstr "Ang mga video sa isang folder sa Nextcloud mo bilang isang row, pinapatugtog sa player app gaya ng VLC, at ang mga larawan nito bilang screensaver."
+
+#: src/lib.rs
+msgid "Videos on Nextcloud"
+msgstr "Mga video sa Nextcloud"
+
+#: src/lib.rs
+msgid "Server address"
+msgstr "Address ng server"
+
+#: src/lib.rs
+msgid "Like https://cloud.example.com, or http://192.168.0.10/nextcloud"
+msgstr "Gaya ng https://cloud.example.com, o http://192.168.0.10/nextcloud"
+
+#: src/lib.rs
+msgid "Username"
+msgstr "Username"
+
+#: src/lib.rs
+msgid "Password"
+msgstr "Password"
+
+#: src/lib.rs
+msgid "An app password, made in Nextcloud under Personal settings, then Security, then Devices & sessions."
+msgstr "Isang app password, ginawa sa Nextcloud sa Personal settings, tapos Security, tapos Devices & sessions."
+
+#: src/lib.rs
+msgid "Folder"
+msgstr "Folder"
+
+#: src/lib.rs
+msgid "The folder to show, and the folders inside it, as in Photos or Media/Holidays. Left empty, all your files."
+msgstr "Ang folder na ipapakita, at ang mga folder sa loob nito, gaya ng Photos o Media/Holidays. Kung walang laman, lahat ng file mo."
+
+#: src/lib.rs
+msgid "Nextcloud turned down the username or app password. Check them in the plugin's settings."
+msgstr "Tinanggihan ng Nextcloud ang username o app password. Tingnan ang mga ito sa settings ng plugin."

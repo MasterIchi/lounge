@@ -1,0 +1,47 @@
+# Lounge, nextcloud: id
+#
+msgid ""
+msgstr ""
+"Language: id\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/lib.rs
+msgid "The videos in a folder on your Nextcloud as a row, played in a player app such as VLC, and its photos as the screensaver."
+msgstr "Video di folder Nextcloud Anda sebagai baris, diputar di aplikasi pemutar seperti VLC, dan fotonya sebagai screensaver."
+
+#: src/lib.rs
+msgid "Videos on Nextcloud"
+msgstr "Video di Nextcloud"
+
+#: src/lib.rs
+msgid "Server address"
+msgstr "Alamat server"
+
+#: src/lib.rs
+msgid "Like https://cloud.example.com, or http://192.168.0.10/nextcloud"
+msgstr "Misalnya https://cloud.example.com atau http://192.168.0.10/nextcloud"
+
+#: src/lib.rs
+msgid "Username"
+msgstr "Nama pengguna"
+
+#: src/lib.rs
+msgid "Password"
+msgstr "Sandi"
+
+#: src/lib.rs
+msgid "An app password, made in Nextcloud under Personal settings, then Security, then Devices & sessions."
+msgstr "Kata sandi aplikasi, dibuat di Nextcloud pada Pengaturan pribadi, lalu Keamanan, lalu Perangkat & sesi."
+
+#: src/lib.rs
+msgid "Folder"
+msgstr "Folder"
+
+#: src/lib.rs
+msgid "The folder to show, and the folders inside it, as in Photos or Media/Holidays. Left empty, all your files."
+msgstr "Folder yang ditampilkan, beserta folder di dalamnya, seperti Photos atau Media/Holidays. Jika dikosongkan, semua file Anda."
+
+#: src/lib.rs
+msgid "Nextcloud turned down the username or app password. Check them in the plugin's settings."
+msgstr "Nextcloud menolak nama pengguna atau kata sandi aplikasi. Periksa di pengaturan plugin."

@@ -1,0 +1,47 @@
+# Lounge, nextcloud: pt-BR
+#
+msgid ""
+msgstr ""
+"Language: pt-BR\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/lib.rs
+msgid "The videos in a folder on your Nextcloud as a row, played in a player app such as VLC, and its photos as the screensaver."
+msgstr "Os vídeos de uma pasta do seu Nextcloud como fileira, tocados num app como o VLC, e as fotos como protetor de tela."
+
+#: src/lib.rs
+msgid "Videos on Nextcloud"
+msgstr "Vídeos no Nextcloud"
+
+#: src/lib.rs
+msgid "Server address"
+msgstr "Endereço do servidor"
+
+#: src/lib.rs
+msgid "Like https://cloud.example.com, or http://192.168.0.10/nextcloud"
+msgstr "Por exemplo, https://cloud.example.com ou http://192.168.0.10/nextcloud"
+
+#: src/lib.rs
+msgid "Username"
+msgstr "Nome de usuário"
+
+#: src/lib.rs
+msgid "Password"
+msgstr "Senha"
+
+#: src/lib.rs
+msgid "An app password, made in Nextcloud under Personal settings, then Security, then Devices & sessions."
+msgstr "Uma senha de aplicativo, criada no Nextcloud em Configurações pessoais, depois Segurança, depois Dispositivos e sessões."
+
+#: src/lib.rs
+msgid "Folder"
+msgstr "Pasta"
+
+#: src/lib.rs
+msgid "The folder to show, and the folders inside it, as in Photos or Media/Holidays. Left empty, all your files."
+msgstr "A pasta a mostrar, com as pastas dentro dela, como Photos ou Media/Holidays. Se ficar vazio, todos os seus arquivos."
+
+#: src/lib.rs
+msgid "Nextcloud turned down the username or app password. Check them in the plugin's settings."
+msgstr "O Nextcloud recusou o usuário ou a senha de aplicativo. Confira nas configurações do plugin."

@@ -1,0 +1,14 @@
+[package]
+name = "lounge-plugin-sports"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Scores: today's games in the leagues you follow, live, coming up and final, from ESPN with no key or account"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+lounge-plugin-sdk.workspace = true
+serde.workspace = true
+serde_json.workspace = true

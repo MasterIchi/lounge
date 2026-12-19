@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="this_tv_storage_title">Speicher</string>
+    <string name="this_tv_storage_free">%1$s frei</string>
+    <string name="this_tv_storage_subtitle">Löscht die Dateien, die Apps für einen schnelleren Start behalten. OK gibt sie frei.</string>
+    <string name="this_tv_storage_needs_power">Platz freigeben braucht Power Setup. OK öffnet es.</string>
+    <string name="this_tv_storage_freeing">Wird freigegeben…</string>
+    <string name="this_tv_storage_freed">%1$s freigegeben</string>
+    <string name="this_tv_storage_nothing">Es gab nichts freizugeben.</string>
+    <string name="this_tv_size_gb">%1$s GB</string>
+    <string name="this_tv_size_mb">%1$s MB</string>
+    <string name="this_tv_speed_title">Geschwindigkeitstest</string>
+    <string name="this_tv_speed_subtitle">Lädt eine Testdatei von Cloudflare, um zu sehen, wie schnell Streams ankommen</string>
+    <string name="this_tv_speed_signal">Signal %1$d %%</string>
+    <string name="this_tv_speed_testing">Wird getestet…</string>
+    <string name="this_tv_speed_mbps">%1$s Mbit/s</string>
+    <string name="this_tv_speed_4k">Reicht für 4K</string>
+    <string name="this_tv_speed_hd">Reicht für HD, 4K kann aber stocken</string>
+    <string name="this_tv_speed_sd">Reicht für SD, HD kann aber stocken</string>
+    <string name="this_tv_speed_slow">Langsam: die meisten Streams werden stocken</string>
+    <string name="this_tv_speed_failed">Der Test wurde nicht beendet. Prüfe die Verbindung und versuche es noch einmal.</string>
+    <string name="this_tv_usage_title">Bildschirmzeit</string>
+    <string name="this_tv_usage_subtitle">Wie lange der Fernseher in den letzten 7 Tagen lief. OK zeigt die Apps, die sie genutzt haben.</string>
+    <string name="this_tv_usage_needs_access">Braucht Nutzungszugriff. OK öffnet Power Setup.</string>
+    <string name="this_tv_usage_hours">%1$d Std. %2$d Min.</string>
+    <string name="this_tv_usage_minutes">%1$d Min.</string>
+    <string name="this_tv_usage_none">Noch nichts</string>
+</resources>
