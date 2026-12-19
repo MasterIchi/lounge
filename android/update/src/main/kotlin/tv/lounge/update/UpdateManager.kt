@@ -109,7 +109,7 @@ class UpdateManager(
     private val context: Context,
     private val power: PowerSetup,
     val currentVersion: String,
-    private val repo: String = "Gingerbreadfork/lounge",
+    private val repo: String = "MasterIchi/lounge",
 ) {
     private val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
     private val _state = MutableStateFlow<UpdateState>(UpdateState.Idle(0L))
