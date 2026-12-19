@@ -262,21 +262,16 @@ private fun VpnMark() {
 }
 
 /**
- * The mark (DESIGN.md §5.x): the sofa 56 dp wide with "Lounge" beside it, set as on the banner,
- * the word's baseline on the sofa's seat so the legs hang below the line as the g's tail does.
+ * The mark: the Aegis A-shield with "Aegis Lounge" beside it, as on the banner.
  */
 @Composable
 private fun Mark(holiday: Holiday?, kids: Boolean) {
-    Row {
-        SofaMark(56.dp, large = false, holiday = holiday, kids = kids, modifier = Modifier.alignBy { (it.measuredHeight * SEAT).roundToInt() })
-        Spacer(Modifier.width(14.dp))
-        Text(
-            "Lounge",
-            style = LoungeTheme.typography.displayXl.copy(fontSize = 30.sp, lineHeight = 30.sp, letterSpacing = (-0.01).em),
-            color = LoungeTheme.colors.limelight,
-            modifier = Modifier.alignByBaseline(),
-        )
-    }
+    AegisLockup(
+        markHeight = 44.dp,
+        gap = 14.dp,
+        style = LoungeTheme.typography.displayXl.copy(fontSize = 30.sp, lineHeight = 30.sp, letterSpacing = (-0.01).em),
+        color = LoungeTheme.colors.limelight,
+    )
 }
 
 /** The buttons that give way on a full bar, in the order they do. */
