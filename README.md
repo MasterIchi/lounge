@@ -350,7 +350,7 @@ WebAssembly will do: the interface is eight imports and ten exports with JSON in
   <img src="docs/readme/sandbox.svg" width="100%" alt="A plugin inside a sandbox. It has a store of its own, its settings and a log. Through one door it fetches from the hosts its manifest names, and what it fetches becomes tiles in rows of its own, spotlights on the Stage and channels in the guide. Android, the file system, sockets and other plugins are out of its reach: a try at them stops at the sandbox wall.">
 </p>
 
-Twenty-eight ship in the APK, written against the same SDK as anyone else's. Turn on the ones you
+Thirty-five ship in the APK, written against the same SDK as anyone else's. Turn on the ones you
 use from the phone or the TV's settings. One that needs a sign-in shows a QR code and a code on its
 page, and carries on by itself once you have signed in on your phone. If an app such as Plex or
 Jellyfin is on the TV and its plugin is off, the home offers to set it up until you do or dismiss
@@ -387,6 +387,10 @@ the offer.
 | Calendar | What is coming up in your calendars, as a row of small tiles to read, each event with its day and time and a leaf showing the date. Reads the private iCal link that Google Calendar, iCloud, Outlook and most others give, so there is nothing to sign in to; repeating events, time zones and daylight saving are worked out on the TV. Pressing a tile shows the whole event: when it ends, where it is and its notes. A week, two weeks or a month ahead, with or without all-day events. |
 | Crypto prices | What each coin costs now and how far it moved in 24 hours, as a row of small tiles to read. Name the coins by ticker or name, or leave it to the ten largest, without stablecoins. Prices in any of 24 currencies. From CoinGecko, with no account or key. |
 | News feeds | The latest headlines from the RSS, Atom and JSON feeds you name, as a row of picture tiles, newest first. A site's own address works too where the site names its feed. Pressing a headline shows the feed's summary of the article. One row for everything or a row for each feed. |
+| Stock prices | What the shares and indexes you name cost now and how far each moved since the last close, as a row of small tiles to read. Other markets by their exchange's ending, as in VOD.L. Left empty, five large indexes. From Yahoo Finance, with no account or key. |
+| Scores | The games in the leagues you follow, from the NFL, NBA and NHL to the Premier League and the Champions League: those on now first with the score, then the kick-offs to come and the final results. Only your teams' games if you name them. From ESPN, with no account or key. |
+| Prayer times | Today's five prayers and sunrise for a town you name, the next one marked, and tomorrow's once the night prayer has passed. Choose the calculation and the Asr school. From AlAdhan, with no account or key. |
+| Nextcloud | The videos in a folder on your Nextcloud, and in the folders inside it, as a row, newest first, played in a player app; its photos as the screensaver. Sign in with an app password. |
 
 Lounge has no player of its own, so a plugin that plays a stream hands it to a player app on the
 TV, such as VLC. Sound, such as a radio station, a podcast or an audiobook, goes to an audio

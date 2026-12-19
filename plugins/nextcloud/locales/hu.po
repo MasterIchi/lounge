@@ -1,0 +1,47 @@
+# Lounge, nextcloud: hu
+#
+msgid ""
+msgstr ""
+"Language: hu\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/lib.rs
+msgid "The videos in a folder on your Nextcloud as a row, played in a player app such as VLC, and its photos as the screensaver."
+msgstr "Egy Nextcloud-mappa videói sorként, lejátszóalkalmazásban, például VLC-ben, a fotói pedig képernyővédőként."
+
+#: src/lib.rs
+msgid "Videos on Nextcloud"
+msgstr "Videók a Nextcloudon"
+
+#: src/lib.rs
+msgid "Server address"
+msgstr "Szervercím"
+
+#: src/lib.rs
+msgid "Like https://cloud.example.com, or http://192.168.0.10/nextcloud"
+msgstr "Például https://cloud.example.com vagy http://192.168.0.10/nextcloud"
+
+#: src/lib.rs
+msgid "Username"
+msgstr "Felhasználónév"
+
+#: src/lib.rs
+msgid "Password"
+msgstr "Jelszó"
+
+#: src/lib.rs
+msgid "An app password, made in Nextcloud under Personal settings, then Security, then Devices & sessions."
+msgstr "Egy alkalmazásjelszó, amelyet a Nextcloudban a Személyes beállítások, Biztonság, Eszközök és munkamenetek alatt hozhatsz létre."
+
+#: src/lib.rs
+msgid "Folder"
+msgstr "Mappa"
+
+#: src/lib.rs
+msgid "The folder to show, and the folders inside it, as in Photos or Media/Holidays. Left empty, all your files."
+msgstr "A megjelenítendő mappa a benne lévő mappákkal, például Photos vagy Media/Holidays. Üresen az összes fájlod."
+
+#: src/lib.rs
+msgid "Nextcloud turned down the username or app password. Check them in the plugin's settings."
+msgstr "A Nextcloud elutasította a felhasználónevet vagy az alkalmazásjelszót. Ellenőrizd őket a bővítmény beállításaiban."

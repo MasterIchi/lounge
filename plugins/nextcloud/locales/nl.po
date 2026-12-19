@@ -1,0 +1,47 @@
+# Lounge, nextcloud: nl
+#
+msgid ""
+msgstr ""
+"Language: nl\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/lib.rs
+msgid "The videos in a folder on your Nextcloud as a row, played in a player app such as VLC, and its photos as the screensaver."
+msgstr "De video’s in een map op je Nextcloud als rij, afgespeeld in een speler-app zoals VLC, en de foto’s als schermbeveiliging."
+
+#: src/lib.rs
+msgid "Videos on Nextcloud"
+msgstr "Video’s op Nextcloud"
+
+#: src/lib.rs
+msgid "Server address"
+msgstr "Serveradres"
+
+#: src/lib.rs
+msgid "Like https://cloud.example.com, or http://192.168.0.10/nextcloud"
+msgstr "Bijvoorbeeld https://cloud.example.com of http://192.168.0.10/nextcloud"
+
+#: src/lib.rs
+msgid "Username"
+msgstr "Gebruikersnaam"
+
+#: src/lib.rs
+msgid "Password"
+msgstr "Wachtwoord"
+
+#: src/lib.rs
+msgid "An app password, made in Nextcloud under Personal settings, then Security, then Devices & sessions."
+msgstr "Een app-wachtwoord, gemaakt in Nextcloud onder Persoonlijke instellingen, dan Beveiliging, dan Apparaten & sessies."
+
+#: src/lib.rs
+msgid "Folder"
+msgstr "Map"
+
+#: src/lib.rs
+msgid "The folder to show, and the folders inside it, as in Photos or Media/Holidays. Left empty, all your files."
+msgstr "De map om te tonen, met de mappen erin, zoals Photos of Media/Holidays. Leeg gelaten: al je bestanden."
+
+#: src/lib.rs
+msgid "Nextcloud turned down the username or app password. Check them in the plugin's settings."
+msgstr "Nextcloud weigerde de gebruikersnaam of het app-wachtwoord. Controleer ze in de instellingen van de plug-in."

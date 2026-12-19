@@ -195,6 +195,22 @@ impl Fetcher {
                     }
                     self.configured(b, &host, timeout).send(body.as_deref().unwrap_or_default()).map_err(|e| fetch_error(e, &url))?
                 }
+                // WebDAV's ways of reading, which a file server such as Nextcloud lists its folders with.
+                "PROPFIND" | "SEARCH" | "REPORT" => {
+                    let mut b = ureq::http::Request::builder().method(method.as_str()).uri(address.as_str());
+                    for (k, v) in &headers {
+                        b = b.header(k, v);
+                    }
+                    if let Some(basic) = &basic {
+                        b = b.header("Authorization", basic);
+                    }
+                    let request = b.body(body.clone().unwrap_or_default()).map_err(|e| fetch_error(ureq::Error::Http(e), &url))?;
+                    let mut config = self.agent.configure_request(request).allow_non_standard_methods(true).timeout_global(Some(timeout));
+                    if self.trusts_own_certificate(&host) {
+                        config = config.tls_config(TlsConfig::builder().disable_verification(true).build());
+                    }
+                    self.agent.run(config.build()).map_err(|e| fetch_error(e, &url))?
+                }
                 _ => {
                     let mut b = match method.as_str() {
                         "DELETE" => self.agent.delete(&address),
@@ -921,6 +937,35 @@ mod tests {
         assert!(err.contains("public internet"), "{err}");
         assert!(resolver.resolve(&public, &verified, timeout()).is_ok());
         assert!(resolver.resolve(&"https://127.0.0.1:9/".parse().unwrap(), &unverified, timeout()).is_ok());
+    }
+
+    #[test]
+    fn a_webdav_search_goes_out_with_its_method_and_body() {
+        let listener = std::net::TcpListener::bind("127.0.0.1:0").unwrap();
+        let port = listener.local_addr().unwrap().port();
+        let seen = std::thread::spawn(move || {
+            let (mut s, _) = listener.accept().unwrap();
+            let mut got = Vec::new();
+            let mut buf = [0u8; 1024];
+            while !String::from_utf8_lossy(&got).contains("</q>") {
+                let n = s.read(&mut buf).unwrap();
+                if n == 0 {
+                    break;
+                }
+                got.extend_from_slice(&buf[..n]);
+            }
+            let _ = std::io::Write::write_all(&mut s, b"HTTP/1.1 207 Multi-Status\r\ncontent-length: 2\r\nconnection: close\r\n\r\nok");
+            String::from_utf8_lossy(&got).into_owned()
+        });
+        let fetcher = Fetcher::guarded(Reach { this_device: vec!["127.0.0.1".into()], ..Reach::default() });
+        let mut request = HttpRequest::get(format!("http://127.0.0.1:{port}/remote.php/dav/"));
+        request.method = "SEARCH".into();
+        request.body = Some("<q></q>".into());
+        let r = fetcher.fetch(&request.header("Content-Type", "text/xml"), &|_| true).unwrap();
+        assert_eq!((r.status, r.body.as_str()), (207, "ok"));
+        let seen = seen.join().unwrap();
+        assert!(seen.starts_with("SEARCH /remote.php/dav/ HTTP/1.1"), "{seen}");
+        assert!(seen.ends_with("<q></q>"), "{seen}");
     }
 
     #[test]

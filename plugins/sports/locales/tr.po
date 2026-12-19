@@ -1,0 +1,119 @@
+# Lounge, sports: tr
+#
+msgid ""
+msgstr ""
+"Language: tr\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/lib.rs
+msgid "Scores"
+msgstr "Skorlar"
+
+#: src/lib.rs
+msgid "The games in the leagues you follow: live scores, what's coming up and final results, from ESPN."
+msgstr "Takip ettiğiniz liglerdeki maçlar: canlı skorlar, yaklaşan maçlar ve sonuçlar, ESPN'den."
+
+#: src/lib.rs
+msgid "Scores from ESPN"
+msgstr "ESPN'den skorlar"
+
+#: src/lib.rs
+msgid "Leagues"
+msgstr "Ligler"
+
+#: src/lib.rs
+msgid "With commas between them: NFL, NBA, WNBA, MLB, NHL, MLS, Premier League, La Liga, Bundesliga, Serie A, Ligue 1, Eredivisie, Champions League, Europa League, College Football, College Basketball."
+msgstr "Virgülle ayrılmış: NFL, NBA, WNBA, MLB, NHL, MLS, Premier League, La Liga, Bundesliga, Serie A, Ligue 1, Eredivisie, Champions League, Europa League, College Football, College Basketball."
+
+#: src/lib.rs
+msgid "Teams"
+msgstr "Takımlar"
+
+#: src/lib.rs
+msgid "Only these teams' games, with commas between them, as in Lakers, Arsenal. Left empty, every game is shown."
+msgstr "Yalnızca bu takımların maçları, virgülle ayrılmış, örneğin Lakers, Arsenal. Boş bırakılırsa tüm maçlar gösterilir."
+
+#: src/lib.rs
+msgid "None of the leagues named in this plugin's settings is one it knows. Use names with commas between them, as in NBA, Premier League."
+msgstr "Bu eklenti, ayarlarındaki liglerin hiçbirini tanımıyor. Virgülle ayrılmış adlar kullanın, örneğin NBA, Premier League."
+
+#. a game being played now; {detail} is how far along it is, as in "Q3 4:21".
+#: src/lib.rs
+msgid "Live, {detail}"
+msgstr "Canlı, {detail}"
+
+#: src/lib.rs
+msgid "Live"
+msgstr "Canlı"
+
+#. a game that is over.
+#: src/lib.rs
+msgid "Final"
+msgstr "Bitti"
+
+#: src/lib.rs
+msgid "Postponed"
+msgstr "Ertelendi"
+
+#: src/lib.rs
+msgid "Cancelled"
+msgstr "İptal edildi"
+
+#: src/lib.rs
+msgid "Coming up"
+msgstr "Yakında"
+
+#. when a game starts on another day, as in "Sat, 19:30".
+#: src/lib.rs
+msgctxt "a day and time"
+msgid "{day}, {time}"
+msgstr "{day} {time}"
+
+#. a time before noon on a 12-hour clock, as in "9:30 am".
+#: src/lib.rs
+msgctxt "before noon"
+msgid "{time} am"
+msgstr "ÖÖ {time}"
+
+#. a time from noon on, on a 12-hour clock, as in "3:30 pm".
+#: src/lib.rs
+msgctxt "from noon"
+msgid "{time} pm"
+msgstr "ÖS {time}"
+
+#. a short name for Monday.
+#: src/lib.rs
+msgctxt "weekday"
+msgid "Mon"
+msgstr "Pzt"
+
+#: src/lib.rs
+msgctxt "weekday"
+msgid "Tue"
+msgstr "Sal"
+
+#: src/lib.rs
+msgctxt "weekday"
+msgid "Wed"
+msgstr "Çar"
+
+#: src/lib.rs
+msgctxt "weekday"
+msgid "Thu"
+msgstr "Per"
+
+#: src/lib.rs
+msgctxt "weekday"
+msgid "Fri"
+msgstr "Cum"
+
+#: src/lib.rs
+msgctxt "weekday"
+msgid "Sat"
+msgstr "Cmt"
+
+#: src/lib.rs
+msgctxt "weekday"
+msgid "Sun"
+msgstr "Paz"

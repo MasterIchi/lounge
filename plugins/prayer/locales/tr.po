@@ -1,0 +1,91 @@
+# Lounge, prayer: tr
+#
+msgid ""
+msgstr ""
+"Language: tr\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/lib.rs
+msgid "Prayer times"
+msgstr "Namaz vakitleri"
+
+#: src/lib.rs
+msgid "Today's five prayers and sunrise for a town you name, the next one marked, from AlAdhan."
+msgstr "Seçtiğiniz şehir için bugünkü beş vakit ve güneşin doğuşu, sıradaki işaretli, AlAdhan'dan."
+
+#: src/lib.rs
+msgid "Town"
+msgstr "Şehir"
+
+#: src/lib.rs
+msgid "As in London or Jakarta."
+msgstr "Örneğin London veya Jakarta."
+
+#: src/lib.rs
+msgid "Country"
+msgstr "Ülke"
+
+#: src/lib.rs
+msgid "Its name or its two-letter code, as in United Kingdom or GB."
+msgstr "Adı veya iki harfli kodu, örneğin United Kingdom veya GB."
+
+#: src/lib.rs
+msgid "Calculation"
+msgstr "Hesaplama"
+
+#: src/lib.rs
+msgid "Asr"
+msgstr "İkindi"
+
+#: src/lib.rs
+msgid "Standard"
+msgstr "Standart"
+
+#: src/lib.rs
+msgid "Hanafi"
+msgstr "Hanefi"
+
+#: src/lib.rs
+msgid "{service} could not find that town. Check the town and country in this plugin's settings."
+msgstr "{service} bu şehri bulamadı. Bu eklentinin ayarlarındaki şehri ve ülkeyi kontrol edin."
+
+#. the time of the next prayer, as in "12:05, next".
+#: src/lib.rs
+msgid "{time}, next"
+msgstr "{time}, sıradaki"
+
+#. the dawn prayer.
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Fajr"
+msgstr "İmsak"
+
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Sunrise"
+msgstr "Güneş"
+
+#. the midday prayer.
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Dhuhr"
+msgstr "Öğle"
+
+#. the afternoon prayer.
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Asr"
+msgstr "İkindi"
+
+#. the sunset prayer.
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Maghrib"
+msgstr "Akşam"
+
+#. the night prayer.
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Isha"
+msgstr "Yatsı"

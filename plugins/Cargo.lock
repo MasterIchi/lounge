@@ -523,6 +523,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "lounge-plugin-nextcloud"
+version = "1.0.4"
+dependencies = [
+ "lounge-plugin-sdk",
+ "quick-xml",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "lounge-plugin-nextpvr"
 version = "1.0.4"
 dependencies = [
@@ -556,6 +566,15 @@ version = "1.0.4"
 dependencies = [
  "lounge-plugin-sdk",
  "quick-xml",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "lounge-plugin-prayer"
+version = "1.0.4"
+dependencies = [
+ "lounge-plugin-sdk",
  "serde",
  "serde_json",
 ]
@@ -605,6 +624,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "lounge-plugin-sports"
+version = "1.0.4"
+dependencies = [
+ "lounge-plugin-sdk",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "lounge-plugin-spotify"
 version = "1.0.4"
 dependencies = [
@@ -612,6 +640,15 @@ dependencies = [
  "serde",
  "serde_json",
  "sha2",
+]
+
+[[package]]
+name = "lounge-plugin-stocks"
+version = "1.0.4"
+dependencies = [
+ "lounge-plugin-sdk",
+ "serde",
+ "serde_json",
 ]
 
 [[package]]

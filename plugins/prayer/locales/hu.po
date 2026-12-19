@@ -1,0 +1,91 @@
+# Lounge, prayer: hu
+#
+msgid ""
+msgstr ""
+"Language: hu\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/lib.rs
+msgid "Prayer times"
+msgstr "Imaidők"
+
+#: src/lib.rs
+msgid "Today's five prayers and sunrise for a town you name, the next one marked, from AlAdhan."
+msgstr "A mai öt ima és a napkelte a megadott településen, a következő megjelölve, az AlAdhan adatai alapján."
+
+#: src/lib.rs
+msgid "Town"
+msgstr "Település"
+
+#: src/lib.rs
+msgid "As in London or Jakarta."
+msgstr "Például London vagy Jakarta."
+
+#: src/lib.rs
+msgid "Country"
+msgstr "Ország"
+
+#: src/lib.rs
+msgid "Its name or its two-letter code, as in United Kingdom or GB."
+msgstr "A neve vagy kétbetűs kódja, például United Kingdom vagy GB."
+
+#: src/lib.rs
+msgid "Calculation"
+msgstr "Számítás"
+
+#: src/lib.rs
+msgid "Asr"
+msgstr "Aszr"
+
+#: src/lib.rs
+msgid "Standard"
+msgstr "Általános"
+
+#: src/lib.rs
+msgid "Hanafi"
+msgstr "Hanafita"
+
+#: src/lib.rs
+msgid "{service} could not find that town. Check the town and country in this plugin's settings."
+msgstr "A(z) {service} nem találta ezt a települést. Ellenőrizd a települést és az országot a bővítmény beállításaiban."
+
+#. the time of the next prayer, as in "12:05, next".
+#: src/lib.rs
+msgid "{time}, next"
+msgstr "{time}, következő"
+
+#. the dawn prayer.
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Fajr"
+msgstr "Fadzsr"
+
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Sunrise"
+msgstr "Napkelte"
+
+#. the midday prayer.
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Dhuhr"
+msgstr "Zuhr"
+
+#. the afternoon prayer.
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Asr"
+msgstr "Aszr"
+
+#. the sunset prayer.
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Maghrib"
+msgstr "Magrib"
+
+#. the night prayer.
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Isha"
+msgstr "Isá"

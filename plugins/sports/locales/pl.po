@@ -1,0 +1,119 @@
+# Lounge, sports: pl
+#
+msgid ""
+msgstr ""
+"Language: pl\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: src/lib.rs
+msgid "Scores"
+msgstr "Wyniki"
+
+#: src/lib.rs
+msgid "The games in the leagues you follow: live scores, what's coming up and final results, from ESPN."
+msgstr "Mecze obserwowanych lig: wyniki na żywo, nadchodzące mecze i wyniki końcowe, z ESPN."
+
+#: src/lib.rs
+msgid "Scores from ESPN"
+msgstr "Wyniki z ESPN"
+
+#: src/lib.rs
+msgid "Leagues"
+msgstr "Ligi"
+
+#: src/lib.rs
+msgid "With commas between them: NFL, NBA, WNBA, MLB, NHL, MLS, Premier League, La Liga, Bundesliga, Serie A, Ligue 1, Eredivisie, Champions League, Europa League, College Football, College Basketball."
+msgstr "Oddzielone przecinkami: NFL, NBA, WNBA, MLB, NHL, MLS, Premier League, La Liga, Bundesliga, Serie A, Ligue 1, Eredivisie, Champions League, Europa League, College Football, College Basketball."
+
+#: src/lib.rs
+msgid "Teams"
+msgstr "Drużyny"
+
+#: src/lib.rs
+msgid "Only these teams' games, with commas between them, as in Lakers, Arsenal. Left empty, every game is shown."
+msgstr "Tylko mecze tych drużyn, oddzielone przecinkami, np. Lakers, Arsenal. Puste pole pokaże wszystkie mecze."
+
+#: src/lib.rs
+msgid "None of the leagues named in this plugin's settings is one it knows. Use names with commas between them, as in NBA, Premier League."
+msgstr "Ta wtyczka nie zna żadnej z lig podanych w ustawieniach. Użyj nazw oddzielonych przecinkami, np. NBA, Premier League."
+
+#. a game being played now; {detail} is how far along it is, as in "Q3 4:21".
+#: src/lib.rs
+msgid "Live, {detail}"
+msgstr "Na żywo, {detail}"
+
+#: src/lib.rs
+msgid "Live"
+msgstr "Na żywo"
+
+#. a game that is over.
+#: src/lib.rs
+msgid "Final"
+msgstr "Koniec"
+
+#: src/lib.rs
+msgid "Postponed"
+msgstr "Przełożony"
+
+#: src/lib.rs
+msgid "Cancelled"
+msgstr "Odwołany"
+
+#: src/lib.rs
+msgid "Coming up"
+msgstr "Wkrótce"
+
+#. when a game starts on another day, as in "Sat, 19:30".
+#: src/lib.rs
+msgctxt "a day and time"
+msgid "{day}, {time}"
+msgstr "{day}, {time}"
+
+#. a time before noon on a 12-hour clock, as in "9:30 am".
+#: src/lib.rs
+msgctxt "before noon"
+msgid "{time} am"
+msgstr "{time} AM"
+
+#. a time from noon on, on a 12-hour clock, as in "3:30 pm".
+#: src/lib.rs
+msgctxt "from noon"
+msgid "{time} pm"
+msgstr "{time} PM"
+
+#. a short name for Monday.
+#: src/lib.rs
+msgctxt "weekday"
+msgid "Mon"
+msgstr "pon."
+
+#: src/lib.rs
+msgctxt "weekday"
+msgid "Tue"
+msgstr "wt."
+
+#: src/lib.rs
+msgctxt "weekday"
+msgid "Wed"
+msgstr "śr."
+
+#: src/lib.rs
+msgctxt "weekday"
+msgid "Thu"
+msgstr "czw."
+
+#: src/lib.rs
+msgctxt "weekday"
+msgid "Fri"
+msgstr "pt."
+
+#: src/lib.rs
+msgctxt "weekday"
+msgid "Sat"
+msgstr "sob."
+
+#: src/lib.rs
+msgctxt "weekday"
+msgid "Sun"
+msgstr "niedz."

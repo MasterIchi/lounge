@@ -1,0 +1,91 @@
+# Lounge, prayer: pl
+#
+msgid ""
+msgstr ""
+"Language: pl\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: src/lib.rs
+msgid "Prayer times"
+msgstr "Godziny modlitw"
+
+#: src/lib.rs
+msgid "Today's five prayers and sunrise for a town you name, the next one marked, from AlAdhan."
+msgstr "Dzisiejsze pięć modlitw i wschód słońca dla wybranego miasta, z zaznaczoną najbliższą, z AlAdhan."
+
+#: src/lib.rs
+msgid "Town"
+msgstr "Miasto"
+
+#: src/lib.rs
+msgid "As in London or Jakarta."
+msgstr "Np. London lub Jakarta."
+
+#: src/lib.rs
+msgid "Country"
+msgstr "Kraj"
+
+#: src/lib.rs
+msgid "Its name or its two-letter code, as in United Kingdom or GB."
+msgstr "Nazwa lub dwuliterowy kod, np. United Kingdom lub GB."
+
+#: src/lib.rs
+msgid "Calculation"
+msgstr "Metoda obliczeń"
+
+#: src/lib.rs
+msgid "Asr"
+msgstr "Asr"
+
+#: src/lib.rs
+msgid "Standard"
+msgstr "Standardowa"
+
+#: src/lib.rs
+msgid "Hanafi"
+msgstr "Hanaficka"
+
+#: src/lib.rs
+msgid "{service} could not find that town. Check the town and country in this plugin's settings."
+msgstr "{service} nie znalazł tego miasta. Sprawdź miasto i kraj w ustawieniach tej wtyczki."
+
+#. the time of the next prayer, as in "12:05, next".
+#: src/lib.rs
+msgid "{time}, next"
+msgstr "{time}, następna"
+
+#. the dawn prayer.
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Fajr"
+msgstr "Fadżr"
+
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Sunrise"
+msgstr "Wschód słońca"
+
+#. the midday prayer.
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Dhuhr"
+msgstr "Zuhr"
+
+#. the afternoon prayer.
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Asr"
+msgstr "Asr"
+
+#. the sunset prayer.
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Maghrib"
+msgstr "Maghrib"
+
+#. the night prayer.
+#: src/lib.rs
+msgctxt "prayer"
+msgid "Isha"
+msgstr "Isza"

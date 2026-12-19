@@ -1,0 +1,119 @@
+# Lounge, sports: nl
+#
+msgid ""
+msgstr ""
+"Language: nl\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/lib.rs
+msgid "Scores"
+msgstr "Uitslagen"
+
+#: src/lib.rs
+msgid "The games in the leagues you follow: live scores, what's coming up and final results, from ESPN."
+msgstr "De wedstrijden in de competities die je volgt: live-uitslagen, wat eraan komt en eindstanden, van ESPN."
+
+#: src/lib.rs
+msgid "Scores from ESPN"
+msgstr "Uitslagen van ESPN"
+
+#: src/lib.rs
+msgid "Leagues"
+msgstr "Competities"
+
+#: src/lib.rs
+msgid "With commas between them: NFL, NBA, WNBA, MLB, NHL, MLS, Premier League, La Liga, Bundesliga, Serie A, Ligue 1, Eredivisie, Champions League, Europa League, College Football, College Basketball."
+msgstr "Met komma’s ertussen: NFL, NBA, WNBA, MLB, NHL, MLS, Premier League, La Liga, Bundesliga, Serie A, Ligue 1, Eredivisie, Champions League, Europa League, College Football, College Basketball."
+
+#: src/lib.rs
+msgid "Teams"
+msgstr "Teams"
+
+#: src/lib.rs
+msgid "Only these teams' games, with commas between them, as in Lakers, Arsenal. Left empty, every game is shown."
+msgstr "Alleen de wedstrijden van deze teams, met komma’s ertussen, zoals Lakers, Arsenal. Leeg gelaten wordt elke wedstrijd getoond."
+
+#: src/lib.rs
+msgid "None of the leagues named in this plugin's settings is one it knows. Use names with commas between them, as in NBA, Premier League."
+msgstr "Deze plug-in kent geen van de competities in zijn instellingen. Gebruik namen met komma’s ertussen, zoals NBA, Premier League."
+
+#. a game being played now; {detail} is how far along it is, as in "Q3 4:21".
+#: src/lib.rs
+msgid "Live, {detail}"
+msgstr "Live, {detail}"
+
+#: src/lib.rs
+msgid "Live"
+msgstr "Live"
+
+#. a game that is over.
+#: src/lib.rs
+msgid "Final"
+msgstr "Afgelopen"
+
+#: src/lib.rs
+msgid "Postponed"
+msgstr "Uitgesteld"
+
+#: src/lib.rs
+msgid "Cancelled"
+msgstr "Afgelast"
+
+#: src/lib.rs
+msgid "Coming up"
+msgstr "Binnenkort"
+
+#. when a game starts on another day, as in "Sat, 19:30".
+#: src/lib.rs
+msgctxt "a day and time"
+msgid "{day}, {time}"
+msgstr "{day} {time}"
+
+#. a time before noon on a 12-hour clock, as in "9:30 am".
+#: src/lib.rs
+msgctxt "before noon"
+msgid "{time} am"
+msgstr "{time} a.m."
+
+#. a time from noon on, on a 12-hour clock, as in "3:30 pm".
+#: src/lib.rs
+msgctxt "from noon"
+msgid "{time} pm"
+msgstr "{time} p.m."
+
+#. a short name for Monday.
+#: src/lib.rs
+msgctxt "weekday"
+msgid "Mon"
+msgstr "ma"
+
+#: src/lib.rs
+msgctxt "weekday"
+msgid "Tue"
+msgstr "di"
+
+#: src/lib.rs
+msgctxt "weekday"
+msgid "Wed"
+msgstr "wo"
+
+#: src/lib.rs
+msgctxt "weekday"
+msgid "Thu"
+msgstr "do"
+
+#: src/lib.rs
+msgctxt "weekday"
+msgid "Fri"
+msgstr "vr"
+
+#: src/lib.rs
+msgctxt "weekday"
+msgid "Sat"
+msgstr "za"
+
+#: src/lib.rs
+msgctxt "weekday"
+msgid "Sun"
+msgstr "zo"
